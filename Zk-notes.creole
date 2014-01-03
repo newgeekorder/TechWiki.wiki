@@ -254,10 +254,10 @@ an example maven build file that then builds assumes
 * [[http://books.zkoss.org/wiki/ZK_Developer's_Reference/MVC/Controller/Wire_Components | Wire Components Ref.]]
 ==== Links and References ====
 * Zk5 ish blog  http://emrpms.blogspot.com/2012/06/list-item-on-select-show-more-details.html
-* Another [[http://ben-bai.blogspot.in/ | zk blog]]
-* Firefox [[http://books.zkoss.org/wiki/ZK_Jet | Zk Plugin]]
-* Zk [[http://sourceforge.net/projects/zk1/files/ | Sourceforge]] projects and files 
-* [[http://zkfiddle.org/ | Zk Fiddle]]
+* Another [[ zk blog | http://ben-bai.blogspot.in/]]
+* Firefox [[Zk Plugin | http://books.zkoss.org/wiki/ZK_Jet ]]
+* Zk [[Sourceforge | http://sourceforge.net/projects/zk1/files/]] projects and files 
+* [[ Zk Fiddle | http://zkfiddle.org/]]
 * Github Zk themes https://github.com/zkoss/zkthemes
 * zk less http://code.google.com/p/zuss/
-* ZK [[http://books.zkoss.org/wiki/ZK_Developer's_Reference/Event_Handling/Event_Queues | Event Queues]]
+* ZK [[Event Queues | http://books.zkoss.org/wiki/ZK_Developer's_Reference/Event_Handling/Event_Queues]]
