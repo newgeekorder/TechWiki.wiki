@@ -54,7 +54,7 @@ Save only data binding annotations
 ==== Form Elements ====
 
 ===== Radio Buttons ====
-<code html>
+{{{
 <radiogroup id="evt">
   		<hbox width="100%" align="start">
 				<label value="Migrate Messages"
