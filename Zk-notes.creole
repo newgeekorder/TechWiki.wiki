@@ -19,7 +19,7 @@ for resolving dependencies. And then add and install Studio
 * http://studio.zkoss.org/resource/plugins/eclipse_4_2
 ==== Button Layouts ==== 
 To align right and put space between buttons 
-<code xml>
+{{{
 <div style="float:right;">
     <button id="Submit" label="Submit" />
     <space spacing="5px" orient="vertical" />
@@ -36,14 +36,14 @@ To get a neat form layout, use grid with fixed columns
 http://www.zkoss.org/zkdemo/input/form_sample
 ==== Data Binding ==== 
 Form level binding
-<code xml>
+{{{
 apply="org.zkoss.bind.BindComposer"
         viewModel="@id('vm') @init('demo.input.form_sample.FormViewModel')"
 }}}        
         
 
 Save only data binding annotations 
-<code xml>
+{{{
    <textbox value="@save(vm.person.firstname)"/>
    <textbox value="@save(vm.person.firstname) @save(vm.tmpperson.firstname)"/>
    <textbox value="@save(vm.person.firstname, before='update')"/>
@@ -114,7 +114,7 @@ zk.afterMount(function () {
 ==== Timer - Refresh ==== 
 Refresh page 
 
-<code xml>
+{{{
 <!-- refresh content every 5 seconds -->
     <timer id="timer" delay="2000" repeats="true" /> 
 }}}
@@ -247,6 +247,8 @@ an example maven build file that then builds assumes
 
 </project>
 }}}
+
+
 
 ==== Wiring up Components ==== 
 * [[http://books.zkoss.org/wiki/ZK_Developer's_Reference/MVC/Controller/Wire_Components | Wire Components Ref.]]
