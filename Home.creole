@@ -8,7 +8,9 @@ Welcome to the TechWiki wiki!
 * [[Application Framework]]
 
 === Java Web Frameworks ====
+
 * [[Zk Notes]]
+* [[ZK 7 Notes]]  [[https://pbs.twimg.com/profile_images/1370461773/ZK_new_logo_normal.png|description]]
 
 ==== Hosting ====
 * [[linode.com | http://linode.com]] linux hosting 
