@@ -3,11 +3,11 @@ Back [[Home]]
 [[http://www.infoworld.com/sites/infoworld.com/files/media/image/jsframe1.png|ballpark usage|width=600px]]
 
 * http://underscorejs.org/ - a jquery extension utility belt library that provides collection functions like **forEach, map, reduce, filter, every, some and indexOf**.
-* [[http://rightjs.org/ | RightJS]]
-* [[http://angularjs.org | AngularJS]]
-* [[http://activejs.org/ | ActiveJS]]
-* [[https://github.com/ded/Ender.js | Ender]] - Novel, open, next level, modular JavaScript. no-library library
-* [[http://www.erbix.com/ | Erbix]]
-* [[https://github.com/theshock/atomjs | Atom]] - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
-* [[http://batmanjs.org/ | batman.js]]
+* [[ RightJS | http://rightjs.org/ ]]
+* [[ AngularJS | http://angularjs.org]]
+* [ActiveJS | http://activejs.org/]]
+* [[Ender | https://github.com/ded/Ender.js]] - Novel, open, next level, modular JavaScript. no-library library
+* [[Erbix | http://www.erbix.com/ ]]
+* [[Atom | https://github.com/theshock/atomjs]] - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
+* [[batman.js | http://batmanjs.org/]]
 * [[ember.js | http://emberjs.com/]] like angularjs, moustache templating and data binding. 
