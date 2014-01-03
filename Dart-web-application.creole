@@ -21,13 +21,13 @@ Dart uses a similar jquery selector
 }}}
 
 
-| **Selector** | **Type** 	| **Example	Description** |
-| ID selector |  #RipVanWinkle	Matches a single, unique element | 
-| HTML element	p | Matches all paragraphs | 
-| HTML element	h1 | Matches all level-one headers | 
-| Class	.classname | Matches all items with the class classname | 
-| Asterisk	*  | Matches all elements | 
-| Attribute	input[type=”button”] | 	Matches all button input elements | 
+| **Selector** | **Type,  | Example	Description** |
+| ID selector   |  #RipVanWinkle     | Matches a single, unique element |
+| HTML element	| p    | Matches all paragraphs | 
+| HTML element	| h1 | Matches all level-one headers | 
+| Class	        | .classname | Matches all items with the class classname | 
+| Asterisk	| *  | Matches all elements | 
+| Attribute	| input[type=”button”]      | Matches all button input elements | 
 
 
 Once you have selected an event you can bind it to events 
