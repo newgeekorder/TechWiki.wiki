@@ -19,3 +19,4 @@ Back [[Home]]
 • [[RowFeeder | https://rowfeeder.com/]] is a tool to cross-post, to track conversations on Twitter and Facebook and to create analytical reports.
 
 * [[ Trendspottr | http://trendspottr.com]] allegedly spots trends
+* [[Dig Site Value | http://digsitesvalue.org/]] Provides website insight 
