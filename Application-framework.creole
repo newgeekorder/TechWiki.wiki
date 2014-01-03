@@ -10,4 +10,4 @@ Back [[Home]]
 * [[http://www.erbix.com/ | Erbix]]
 * [[https://github.com/theshock/atomjs | Atom]] - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
 * [[http://batmanjs.org/ | batman.js]]
-* [[http://emberjs.com/ | ember.js ]] like angularjs, moustache templating and data binding. 
+* [[ember.js | http://emberjs.com/]] like angularjs, moustache templating and data binding. 
