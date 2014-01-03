@@ -11,6 +11,9 @@ Welcome to the TechWiki wiki!
 
  | - [[Zk Notes]] \\ - [[ZK 7 Notes]]   | [[https://pbs.twimg.com/profile_images/1370461773/ZK_new_logo_normal.png|description]] | 
 
+==== Social Media =====
+* [[Social Media Mgt]]
+
 ==== Hosting ====
 * [[linode.com | http://linode.com]] linux hosting 
 * [[tagadab | http://www.tagadab.com/ ]] uk hosting similar price £14  pm
