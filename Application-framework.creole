@@ -1,6 +1,6 @@
 Back [[Home]]
 
-[[http://www.infoworld.com/sites/infoworld.com/files/media/image/jsframe1.png|300px| ballpark popularity]]
+{{http://www.infoworld.com/sites/infoworld.com/files/media/image/jsframe1.png?300px}}
 
 * http://underscorejs.org/ - a jquery extension utility belt library that provides collection functions like **forEach, map, reduce, filter, every, some and indexOf**.
 * [[http://emberjs.com/ | ember.js ]] like angularjs, mustache templating and data binding. 
