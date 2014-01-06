@@ -3,6 +3,15 @@ Back [[Home]]
 * Angular Js api notes http://docs.angularjs.org/
 
 
+Angualrjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates.
+
+**Templates** are snippets of HTML, which contain parts of the UI of our application. In this tutorial we'll use only one, but in a bigger app it would make sense to separate different, re-usable UI components into separate templates.
+
+**Controllers** handle most of the complex logic related to data and templates. The core of a controller is the {{{$scope}}} object, which injects data into a template. It binds data in both ways, meaning that changes are propagated from controllers to views and vice versa. It's really handy, and we'll get into that a bit later.
+
+Router maps URLs to certain templates and controllers. Routers make deep links possible.
+
+**Services** are wrappers for functionality in AngularJS. We will implement a resource-service
 ==== Misc ====
 * [[Angular Js and Microsoft MVC | http://www.justinemathews.com/?p=122]] 4 aps backend
 * Nice intro to [[Angular Routing and Views | http://scotch.io/tutorials/javascript/single-page-apps-with-angularjs-routing-and-templating]] 
