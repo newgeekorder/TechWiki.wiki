@@ -21,3 +21,6 @@ Welcome to the TechWiki wiki!
 * cloud66.com 
 * [[nosupportlinuxhosting | https://www.nosupportlinuxhosting.com]] $1 per month
 * [[http://www.bytemark.co.uk/]] £10 pm (Damian uses)
+
+== Functional Languages ==
+* [[elixir notes]] 
