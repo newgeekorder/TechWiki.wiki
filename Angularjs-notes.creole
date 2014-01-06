@@ -9,9 +9,13 @@ Angualrjs typically work with single page applications starting with a single **
 
 **Controllers** handle most of the complex logic related to data and templates. The core of a controller is the {{{$scope}}} object, which injects data into a template. It binds data in both ways, meaning that changes are propagated from controllers to views and vice versa. It's really handy, and we'll get into that a bit later.
 
-Router maps URLs to certain templates and controllers. Routers make deep links possible.
+**Router** maps URLs to certain templates and controllers. Routers make deep links possible.
 
 **Services** are wrappers for functionality in AngularJS. We will implement a resource-service
+
+==== Extensions ====
+* [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
+
 ==== Misc ====
 * [[Angular Js and Microsoft MVC | http://www.justinemathews.com/?p=122]] 4 aps backend
 * Nice intro to [[Angular Routing and Views | http://scotch.io/tutorials/javascript/single-page-apps-with-angularjs-routing-and-templating]] 
