@@ -4,7 +4,7 @@ Back [[Home]]
 
 * [[ Sprotcore | http://sproutcore.com/]] client side mvc
 * [[ RightJS | http://rightjs.org/ ]]
-* [[ AngularJS | http://angularjs.org]]
+* [[ AngularJS | http://angularjs.org]] - [[AngularJs Notes]]
 * [[ ActiveJS | http://activejs.org/]]
 * [[ Erbix | http://www.erbix.com/ ]]
 * [[ Atom | https://github.com/theshock/atomjs]] - Atom is compact JavaScript framework oriented on modern browsers, which allows to support quite broad list of features without keeping a lot of cruft necessary to implement them in old browsers. MIT/LGPL.
