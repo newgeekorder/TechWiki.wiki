@@ -1,4 +1,4 @@
-Back [[Home]] 
+Back [[Home]] see also [[Angular Dart]]
 
 * Angular Js api notes http://docs.angularjs.org/
 
@@ -15,7 +15,7 @@ Angualrjs typically work with single page applications starting with a single **
 
 ==== Extensions ====
 * [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
-* [[Angular modules  | http://ngmodules.org/]]
+* [[Angular modules  | http://ngmodules.org/]] including the important [[Angular Grid | http://angular-ui.github.io/ng-grid/]]
 
 ==== Misc ====
 * [[Angular Js and Microsoft MVC | http://www.justinemathews.com/?p=122]] 4 aps backend
