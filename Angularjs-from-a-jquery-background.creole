@@ -107,7 +107,7 @@ But for that matter, our view could look like this:
 
 And now instead of using an unordered list, we're using Bootstrap alert boxes. And we never had to change the controller code! But more importantly, no matter where or how the log gets updated, the view will change too. Automatically. Neat!
 
-Though I didn't show it here, the data binding is two-way. So those log messages could also be editable in the view just by doing this: <input ng-model="entry.msg" />. And there was much rejoicing.
+Though I didn't show it here, the data binding is two-way. So those log messages could also be editable in the view just by doing this: {{{<input ng-model="entry.msg" /> }}} . And there was much rejoicing.
 
 ==== Distinct model layer ====
 
