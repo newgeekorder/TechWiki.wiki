@@ -19,6 +19,7 @@ Angualrjs typically work with single page applications starting with a single **
 * [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
 * [[Angular modules  | http://ngmodules.org/]] including the important [[Angular Grid | http://angular-ui.github.io/ng-grid/]]
 * [[Bootsrap components in pure AngularJs | http://angular-ui.github.io/bootstrap/]]
+* [[Angularjs and d3js | https://leanpub.com/d3angularjs]]
 
 ==== Backend Integration ====
 * Jackson or Fastjson can be used to json-ize a java object and Jackson is supported by Spring MVC
