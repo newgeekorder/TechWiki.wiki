@@ -1,8 +1,10 @@
 Back [[Home]] see also [[Angular Dart]]
 
-* Angular Js api notes http://docs.angularjs.org/
+==== Overview ====
+* Official Angular Js api notes http://docs.angularjs.org/
+* [[AngularJs from a JQuery Background]] originally from Stackoverflow
 
-
+==== Notes =====
 Angualrjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates.
 
 **Templates** are snippets of HTML, which contain parts of the UI of our application. In this tutorial we'll use only one, but in a bigger app it would make sense to separate different, re-usable UI components into separate templates.
