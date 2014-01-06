@@ -15,6 +15,7 @@ Angualrjs typically work with single page applications starting with a single **
 
 ==== Extensions ====
 * [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
+* [[Angular modules  | http://ngmodules.org/]]
 
 ==== Misc ====
 * [[Angular Js and Microsoft MVC | http://www.justinemathews.com/?p=122]] 4 aps backend
