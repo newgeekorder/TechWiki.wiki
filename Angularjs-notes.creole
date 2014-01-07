@@ -31,3 +31,4 @@ Angualrjs typically work with single page applications starting with a single **
 * [[Drag and Drop Form Builder | http://kelp404.github.io/angular-form-builder/]]
 * [[plnkr.co | http://plnkr.co/tags/angularjs]] online AngularJs play area 
 * [[Online Training Videos | https://egghead.io/lessons]]
+* [[Smooth Scroll Directive | https://github.com/arnaudbreton/angular-smoothscroll]]
