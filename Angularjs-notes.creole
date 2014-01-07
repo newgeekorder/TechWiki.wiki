@@ -29,3 +29,4 @@ Angualrjs typically work with single page applications starting with a single **
 * Nice intro to [[Angular Routing and Views | http://scotch.io/tutorials/javascript/single-page-apps-with-angularjs-routing-and-templating]] 
 * [[Demonstration Form Builder | http://selmanh.github.io/angularjs-form-builder/#/]]
 * [[plnkr.co | http://plnkr.co/tags/angularjs]] online AngularJs play area 
+* [[Online Training Videos | https://egghead.io/lessons]]
