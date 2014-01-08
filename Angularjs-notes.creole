@@ -35,6 +35,7 @@ This will provide: **Accordian**,  **Alerts**, **Buttons**, **Carousel**, **Coll
 ==== Backend Integration ====
 * Jackson or Fastjson can be used to json-ize a java object and Jackson is supported by Spring MVC
 * [[Angular Js and Microsoft MVC | http://www.justinemathews.com/?p=122]] 4 aps backend
+* [[Restangular | https://github.com/mgonto/restangular]] a rest framework for Angularjs
 
 ==== Misc ====
 * Nice intro to [[Angular Routing and Views | http://scotch.io/tutorials/javascript/single-page-apps-with-angularjs-routing-and-templating]] 
