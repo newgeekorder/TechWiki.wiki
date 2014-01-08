@@ -54,6 +54,33 @@ For each new file created  grabs the myApp namespace and you're automatically bo
 Some advise creating a new file for each **Controller**, **Directive**, **Factory** etc. 
 Then concatenate them all and push the single script file into the DOM on the fly using something like Grunt.
 
+=== Controllers === 
+
+Now you've grasped the concept of MVC and a basic setup, let's check out Angular's implementation on how you can get going with Controllers.
+
+Taking the example from above, we can take a baby step into pushing some data into the DOM from a controller. Angular uses a templating-style {{ handlebars }} syntax for talking to your HTML. Your HTML should (ideally) contain no physical text or hard coded values to make the most of Angular. Here's an example of pushing a simple String into the DOM:
+
+{{{
+<div ng-app="myApp">
+    <div ng-controller="MainCtrl">
+         {{ text }}
+    </div>
+</div>
+}}}
+
+and script 
+{{{
+var myApp = angular.module('myApp', []);
+
+myApp.controller('MainCtrl', ['$scope', function ($scope) {
+    
+    $scope.text = 'Hello, Angular fanatic.';
+    
+}]);
+}}}
+
+The result data binding "Hello, Angular fanatic." into the Angular html page.
+
 ==== Injecting Pages into the Main Layout === 
 
 **ng-view** is an Angular directive that will include the template of the current route (/home, /about, or /contact) in the main layout file. In plain words, it takes the file we want based on the route and injects it into our main layout (index.html).
