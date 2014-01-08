@@ -46,6 +46,7 @@ This will provide: **Accordian**,  **Alerts**, **Buttons**, **Carousel**, **Coll
 * [[Yo | http://yeoman.io/]] scaffolds out a new application, writing your Grunt configuration and pulling in relevant Grunt tasks that you might need for your build.
 * [[Grunt | http://yeoman.io/]] is used to build, preview and test your project, thanks to help from tasks curated by the Yeoman team and grunt-contrib.
 * [[ Bower | http://yeoman.io/]] is used for dependency management, so that you no longer have to manually download and manage your scripts.
+* [[Karma | http://karma-runner.github.io/0.10/index.html]] Angular team's own test runner
  
 
 ==== Misc ====
