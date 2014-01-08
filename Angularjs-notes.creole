@@ -56,3 +56,4 @@ This will provide: **Accordian**,  **Alerts**, **Buttons**, **Carousel**, **Coll
 * [[Online Training Videos | https://egghead.io/lessons]]
 * [[Smooth Scroll Directive | https://github.com/arnaudbreton/angular-smoothscroll]]
 * An extensive collection of links for [[Learning AngularJs | https://github.com/jmcunningham/AngularJS-Learning]]
+* [[Angularjs and IE | http://docs.angularjs.org/guide/ie]]
