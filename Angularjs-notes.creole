@@ -16,6 +16,8 @@ Angualrjs typically work with single page applications starting with a single **
 **Services** are wrappers for functionality in AngularJS. We will implement a resource-service
 
 **Directives** are a means to provide a custom tag that appears in the application to provide html, css and/or dom manipulation e.g  {{{<datepicker>}}}
+* [[Getting Started with Directives]]
+
 
 ==== Extensions ====
 * [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
