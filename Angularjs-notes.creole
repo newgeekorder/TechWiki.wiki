@@ -11,7 +11,13 @@ Simple AngularJs pages provide **Dynamic Binding** with Javacript data, meaning 
 
 Getting Started with [[Dynamic Binding]]
 
-**Templates** are snippets of HTML, which contain parts of the UI of our application. In this tutorial we'll use only one, but in a bigger app it would make sense to separate different, re-usable UI components into separate templates.
+**Directives** are a means to provide a custom tag that appears in the application to provide html, css and/or dom manipulation e.g  {{{<datepicker>}}}, there are whole series of **core** directives used for creating typical web and html forms http://docs.angularjs.org/api/ng#directive
+
+Custom directives can also be created see,  [[Getting Started with Directives]]
+
+The directives are used in plain html and in templates to create content
+
+**Templates** are snippets of HTML, which contain parts of the UI of our application.
 
 **Controllers** handle most of the complex logic related to data and templates. The core of a controller is the {{{$scope}}} object, which injects data into a template. It binds data in both ways, meaning that changes are propagated from controllers to views and vice versa. It's really handy, and we'll get into that a bit later.
 
@@ -19,8 +25,7 @@ Getting Started with [[Dynamic Binding]]
 
 **Services** are wrappers for functionality in AngularJS. We will implement a resource-service
 
-**Directives** are a means to provide a custom tag that appears in the application to provide html, css and/or dom manipulation e.g  {{{<datepicker>}}}
-* [[Getting Started with Directives]]
+
 
 
 ==== Extensions ====
