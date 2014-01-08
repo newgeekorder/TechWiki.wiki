@@ -245,3 +245,6 @@ scope.toggle = function(index) {
 }}}
 
 One thing extremely important to note over here is that the object passed as argument should have the same key values (i.e. newRating) as they were passed in the html call to the function. So if you had called the sendRatingToServer() function as sendRatingToServer(rating, stars) it needs to be called in the directive with the same keys i.e., scope.onRatingSelected({rating: index+1, stars: 5});
+
+==== See it in Action ====
+* http://jsfiddle.net/abhiroop/G3UCK/1/light/
