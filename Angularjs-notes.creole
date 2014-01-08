@@ -23,6 +23,9 @@ Angualrjs typically work with single page applications starting with a single **
 * [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
 * [[Angular modules  | http://ngmodules.org/]] including the important [[Angular Grid | http://angular-ui.github.io/ng-grid/]]
 * [[Bootsrap components in pure AngularJs | http://angular-ui.github.io/bootstrap/]]
+This will provide: **Accordian**,  **Alerts**, **Buttons**, **Carousel**, **Collapse**, **Datepicker**, **Modal**, **Pagination**, **Popover**, **Progress Bar**, **Ratings**, **Tabs**, **TimePicker**, **Tooltip**, **TypeAhead**
+
+
 * [[Angularjs and d3js | https://leanpub.com/d3angularjs]]
 
 ==== Backend Integration ====
