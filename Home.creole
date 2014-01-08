@@ -5,6 +5,7 @@ Welcome to the TechWiki wiki!
 
 
 ==== Javascript ==== 
+* [[Javascript Notes]]
 * [[Application Framework]] including [[AngularJs Notes]]
 * [[Javascript Libraries]] including grunt
 
