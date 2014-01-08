@@ -5,7 +5,11 @@ Back [[Home]] see also [[Angular Dart]]
 * [[AngularJs from a JQuery Background]] originally from Stackoverflow
 
 ==== Notes =====
-Angualrjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates.
+Angualrjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates. 
+
+Simple AngularJs pages provide **Dynamic Binding** with Javacript data, meaning html elements with braces **{{value}}** will be subsituted. 
+
+Getting Started with [[Dynamic Binding]]
 
 **Templates** are snippets of HTML, which contain parts of the UI of our application. In this tutorial we'll use only one, but in a bigger app it would make sense to separate different, re-usable UI components into separate templates.
 
