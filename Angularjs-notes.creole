@@ -5,7 +5,34 @@ Back [[Home]] see also [[Angular Dart]]
 * [[AngularJs from a JQuery Background]] originally from Stackoverflow
 
 ==== Notes =====
+AngularJs is a modern html5 ready client (javascript) web framework for MVC and MVVC web development.
+
 Angualrjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates. 
+
+==== Angular and Mvc ====
+The pretty standard MVC pattern applied to AngularJs looks like:
+
+**Model:** the data structure behind a specific piece of the application, usually JSON. For instance a group of User IDs could have the following model:
+{{{
+{
+  "users" : [{
+    "name": "Joe Bloggs",
+    "id": "82047392"
+  },{
+    "name": "John Doe",
+    "id": "65198013"
+  }]
+}
+}}}
+
+The data is retrived from the server typically in ajax calls. People familiar with jQuery use {{{$.ajax}}} method, **but** Angular wraps this in {{{$http}}}
+
+**View:** The view in angular is your HTML and/or rendered output. Using an MVC framework, you'll pull down Model data which updates your View and displays the relevant data in your HTML. This can include Angular's own templates used in custom directives (more on these later)
+
+**Controller:** Angular's javascript controller class(es) manage the interaction in the page and the backend data
+
+
+==== Overview ====
 
 Simple AngularJs pages provide **Dynamic Binding** with Javacript data, meaning html elements with braces **{{value}}** will be subsituted. 
 
@@ -25,7 +52,8 @@ The directives are used in plain html and in templates to create content
 
 **Services** are wrappers for functionality in AngularJS. We will implement a resource-service
 
-
+==== Starting a Bare Essential Angular Project ====
+* This example creates a [[Bare Essential AngularJs Project]]
 
 
 ==== Extensions ====
