@@ -17,3 +17,6 @@ Grunt uses **package.json** to provide some form of dependency mgt
   }
 }
 }}}
+
+==== Multi Client ====
+* http://conditionizr.com/ - detect the client (mobile,desktop) and load the appropriate assets
