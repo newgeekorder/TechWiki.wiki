@@ -55,6 +55,28 @@ The directives are used in plain html and in templates to create content
 ==== Starting a Bare Essential Angular Project ====
 * This example creates a [[Bare Essential AngularJs Project]]
 
+==== Chaining Requests ====
+Yes, this is handled very elegantly by AngularJS since its $http service is build around the PromiseAPI. Basically a call to any of $http methods return a promise and you can promises very easily by using the then method. Here is an example:
+
+{{{
+$http.get('http://host.com/first')
+   .then(function(result){
+    //post-process results and return
+    return myPostProcess1(result.data); 
+   })
+   .then(function(resultOfPostProcessing){
+    return $http.get('http://host.com/second'); 
+   })
+   .then(function(result){
+    //post-process results of the second call and return
+    return myPostProcess2(result.data); 
+   })
+   .then(function(result){
+      //do something where the last call finished
+   });
+}}}
+
+
 
 ==== Extensions ====
 * [[Angular Ui | http://angular-ui.github.io/]] Adding components to angular a little like jquery ui
