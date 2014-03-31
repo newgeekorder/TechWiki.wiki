@@ -108,3 +108,4 @@ This will provide: **Accordian**,  **Alerts**, **Buttons**, **Carousel**, **Coll
 * [[Smooth Scroll Directive | https://github.com/arnaudbreton/angular-smoothscroll]]
 * An extensive collection of links for [[Learning AngularJs | https://github.com/jmcunningham/AngularJS-Learning]]
 * [[Angularjs and IE | http://docs.angularjs.org/guide/ie]]
+* [[Sublime 2 Package | https://github.com/angular-ui/AngularJS-sublime-package]]
