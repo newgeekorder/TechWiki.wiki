@@ -13,6 +13,8 @@ Back [[Home]]
 === Client and Server - Javascript frameworks  === 
 * [[Meteor | https://www.meteor.com/main ]] - node.js currently under rewrite to regain popularity
 * [[Nowjs | http://nowjs.org/ ]] slow site doesn't inspire confidence :-) 
+* [[Mean]]
+
 
 === Node Build Tools ===
 * [[bower]], [[grunt]]
