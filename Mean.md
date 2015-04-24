@@ -1,3 +1,5 @@
-```$ npm install -g mean-cli
+```
+$ npm install -g mean-cli
 $ mean init <myApp>
-$ cd <myApp> && npm install```
+$ cd <myApp> && npm install
+```
