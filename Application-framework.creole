@@ -1,6 +1,5 @@
 Back [[Home]]
 
-[[http://www.infoworld.com/sites/infoworld.com/files/media/image/jsframe1.png|ballpark usage|width=600px]]
 
 * [[ Sprotcore | http://sproutcore.com/]] client side mvc
 * [[ RightJS | http://rightjs.org/ ]]
@@ -14,6 +13,9 @@ Back [[Home]]
 === Client and Server - Javascript frameworks  === 
 * [[Meteor | https://www.meteor.com/main ]] - node.js currently under rewrite to regain popularity
 * [[Nowjs | http://nowjs.org/ ]] slow site doesn't inspire confidence :-) 
+
+=== Node Build Tools ===
+* [[bower]], [[grunt]]
 
 ==== Single Page Frameworks ====
 * [[ScaleApp | http://www.scaleapp.org/]] 
