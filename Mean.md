@@ -16,7 +16,7 @@ not surprisingly the application expects mongo to be present, for development pu
 mongod --datapath \home\richard\data --smallfiles 
 ```
 
-== Mean.io vs Mean.js ==
+## Mean.io vs Mean.js 
 
 Both use swig for templating, they both use karma and mocha for tests, grunt with livereload, passport integration, nodemon, etc.
 
