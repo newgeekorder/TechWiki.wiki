@@ -11,6 +11,8 @@ add to $Path
 
 * pg_ctl - postgresql control 
 
+
+Starting/Stopping the Server. To stop the server, use:
 ```
-pg_ctl -D /opt/PostgresPlus/8.3R2AS/data stop 
+$ pg_ctl stop
 ```
