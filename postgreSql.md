@@ -20,4 +20,4 @@ where $PGDATA is expected to be the location of the data folder
 or 
 
 ## Links and References 
-* Official (Postgresql wiki)[https://wiki.postgresql.org/wiki/Main_Page]
+* Official [Postgresql wiki](https://wiki.postgresql.org/wiki/Main_Page)
