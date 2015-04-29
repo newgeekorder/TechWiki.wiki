@@ -33,6 +33,10 @@ will take you to the shell and
 ```
 CREATE DATABASE lusiadas;
 ```
+to quit the terminal enter 
+```
+\q
+```
 
 ## Links and References 
 * Official [Plsql Commands](http://www.postgresql.org/docs/current/static/sql-commands.html)
