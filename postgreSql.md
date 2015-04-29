@@ -23,5 +23,17 @@ $ pg_ctl stop
 where $PGDATA is expected to be the location of the data folder 
 or 
 
+## Creating a Database 
+Again as postgres user 
+```
+$ plsql 
+```
+will take you to the shell and 
+
+```
+CREATE DATABASE lusiadas;
+```
+
 ## Links and References 
-* Official [Postgresql wiki](https://wiki.postgresql.org/wiki/Main_Page)
+* Official [Plsql Commands](http://www.postgresql.org/docs/current/static/)
+* Official  [Postgresql wiki](https://wiki.postgresql.org/wiki/Main_Page)
