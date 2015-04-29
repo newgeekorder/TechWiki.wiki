@@ -35,5 +35,5 @@ CREATE DATABASE lusiadas;
 ```
 
 ## Links and References 
-* Official [Plsql Commands](http://www.postgresql.org/docs/current/static/)
+* Official [Plsql Commands](http://www.postgresql.org/docs/current/static/sql-commands.html)
 * Official  [Postgresql wiki](https://wiki.postgresql.org/wiki/Main_Page)
