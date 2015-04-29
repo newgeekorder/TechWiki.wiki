@@ -16,3 +16,5 @@ Starting/Stopping the Server. To stop the server, use:
 ```
 $ pg_ctl stop
 ```
+where $PGDATA is expected to be the location of the data folder 
+or 
