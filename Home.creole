@@ -19,6 +19,9 @@ Welcome to the TechWiki wiki!
 ==== Social Media =====
 * [[Social Media Mgt]]
 
+==== Databases ====
+* [[postgreSql]]
+
 ==== Hosting ====
 * [[linode.com | http://linode.com]] linux hosting 
 * [[tagadab | http://www.tagadab.com/ ]] uk hosting similar price £14  pm
