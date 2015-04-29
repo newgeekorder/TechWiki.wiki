@@ -33,6 +33,13 @@ will take you to the shell and
 ```
 CREATE DATABASE lusiadas;
 ```
+or a more elaborate example:
+```
+CREATE DATABASE IF NOT EXISTS testDb
+    WITH OWNER = postgres
+    ENCODING = 'UTF8'
+    CONNECTION LIMIT = -1;
+```
 to quit the terminal enter 
 ```
 \q
