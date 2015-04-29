@@ -31,15 +31,15 @@ $ plsql
 will take you to the shell and 
 
 ```
-CREATE DATABASE lusiadas;
+CREATE DATABASE testdata;
 ```
-or a more elaborate example:
+(!) Note: it seems only lowercase database names are supported
+
+Connect to the created database
 ```
-CREATE DATABASE IF NOT EXISTS testDb
-    WITH OWNER = postgres
-    ENCODING = 'UTF8'
-    CONNECTION LIMIT = -1;
+\connect testdata
 ```
+
 to quit the terminal enter 
 ```
 \q
