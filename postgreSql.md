@@ -6,6 +6,10 @@ add to $Path
 ```
 /opt/PostgreSQL/9.4/bin
 ```
+Postgresql commands typically need to run as postgress 
+```
+sudo su postgres
+```
 
 ## Postgresql Commands 
 
