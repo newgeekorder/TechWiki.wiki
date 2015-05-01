@@ -166,7 +166,18 @@ ndexing for full-text search
 PostgreSQL includes a capable full-text search (FTS) package, available as  a core feature starting in 8.3. Both GIN and GiST indexes can be used to  accelerate text searches done that way. The basic idea is that GIN is better  suited for relatively static data, while GiST performs better with frequently  updated, dynamic text. 
 
 ## Index Types 
-Postgres allows the support of different indexes that have various performance/flexability options depending on the type of data being stored 
+Postgres allows the support of different indexes that have various performance/flexibility options depending on the type of data being stored 
+
+Unique indices are enforced by the Primary Key word :
+
+``` 
+CREATE TABLE t(k serial PRIMARY KEY,v integer);
+```
+```
+CREATE TABLE t(k serial,v integer);
+ALTER TABLE t ADD CONSTRAINT k_key UNIQUE (k);
+```
+
 
 * **B-Tree** - Balenced Tree (both left and right) makes it fast to find both text and numeric values using > or < including text searches that _begin with_ specific values. More complex text searches may wish to use a different index. 
 * **Hash** - is a key value lookup optimal when you are doing equality (not range) lookups. 
