@@ -17,3 +17,4 @@ Some implementations of the SDN protocols include
 ## SDN for Docker 
 ![](http://64.91.234.195/~projcali/wp-content/uploads/2015/03/Project-Calico-logo-215x69-large-text.png)
 * SDN for Docker using [Calico Docker](https://github.com/Metaswitch/calico-docker/blob/master/README.md)
+Calico can provide networking in a Docker environment. Each container gets its own IP, there is no encapsulation and it can support massive scale.
