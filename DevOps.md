@@ -11,7 +11,11 @@ The practice of
 * environment deployment 
 * automated testing 
 
-## Dev Ops Scripting
+## DevOps Scripting
 
-* Dev Ops Scripting with [[Chef]]
+* DevOps Scripting with [[Chef]]
 
+## Build Tools 
+
+
+## Monitoring 
