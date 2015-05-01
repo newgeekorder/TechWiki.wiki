@@ -19,6 +19,10 @@ Welcome to the TechWiki wiki!
 ==== Social Media =====
 * [[Social Media Mgt]]
 
+==== DevOps ====
+* [[Chef]], [[Vagrant]]
+
+
 ==== Networking ====
 * [[Software Defined Networking]]
 
