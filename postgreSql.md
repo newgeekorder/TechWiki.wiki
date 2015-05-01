@@ -129,6 +129,39 @@ and queried
 SELECT path FROM test WHERE path <@ 'All.All_TV';
 ```
 
+### Special Tree Query Language 
+
+* _ltree_ stores a label path
+
+* _lquery_ represents a regular-expression-like pattern for matching ltree values
+
+| foo       |  Match the exact label path foo | 
+| *.foo.*   |  Match any label path containing the label foo | 
+| *.foo     |  Match any label path whose last label is foo  | 
+
+Star symbols can also be quantified to restrict how many labels they can match:
+
+*{n}        Match exactly n labels
+*{n,}       Match at least n labels
+*{n,m}      Match at least n but not more than m labels
+*{,m}       Match at most m labels — same as  *{0,m}
+There are several modifiers that can be put at the end of a non-star label in lquery to make it match more than just the exact match:
+
+@           Match case-insensitively, for example a@ matches A
+*           Match any label with this prefix, for example foo* matches foobar
+%           Match initial underscore-separated words
+
+
+
+
+## Key Value Store - hstore 
+Like the tree implementaton there is a 
+
+http://www.postgresql.org/docs/current/static/hstore.html
+
+## Full Text Search 
+
+
 ## Links and References 
 * Official [Plsql Commands](http://www.postgresql.org/docs/current/static/sql-commands.html)
 * Official  [Postgresql wiki](https://wiki.postgresql.org/wiki/Main_Page)
