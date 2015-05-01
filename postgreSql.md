@@ -104,6 +104,30 @@ CREATE TABLE films (
 |	uuid	|	 	|	universally unique identifier	|
 |	xml	|	 	|	XML data	|
 
+##Trees 
+One of the more useful and unique features of Postgres is the supporting of tree structures. In order to use the ltree extension it needs to be enabled by super user:
+
+```
+CREATE EXTENSION ltree;
+```
+
+Then trees can be created 
+```
+CREATE TABLE test (path ltree);
+INSERT INTO test VALUES ('All');
+INSERT INTO test VALUES ('All.All_TV');
+INSERT INTO test VALUES ('All.All_TV.Linear');
+INSERT INTO test VALUES ('All.All_TV.Linear.Pay');
+INSERT INTO test VALUES ('All.All_TV.On_Demand.Subscription.Pull.Movies_SVOD_Window');
+CREATE INDEX path_gist_idx ON test USING gist(path);
+CREATE INDEX path_idx ON test USING btree(path);
+```
+
+and queried 
+
+```
+SELECT path FROM test WHERE path <@ 'All.All_TV';
+```
 
 ## Links and References 
 * Official [Plsql Commands](http://www.postgresql.org/docs/current/static/sql-commands.html)
