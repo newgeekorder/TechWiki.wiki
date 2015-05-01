@@ -161,6 +161,17 @@ http://www.postgresql.org/docs/current/static/hstore.html
 
 ## Full Text Search 
 
+ndexing for full-text search 
+ 
+PostgreSQL includes a capable full-text search (FTS) package, available as  a core feature starting in 8.3. Both GIN and GiST indexes can be used to  accelerate text searches done that way. The basic idea is that GIN is better  suited for relatively static data, while GiST performs better with frequently  updated, dynamic text. 
+
+## Index Types 
+Postgres allows the support of different indexes that have various performance/flexability options depending on the type of data being stored 
+
+* **B-Tree** - Balenced Tree (both left and right) makes it fast to find both text and numeric values using > or < including text searches that _begin with_ specific values. More complex text searches may wish to use a different index. 
+* **Hash** - is a key value lookup optimal when you are doing equality (not range) lookups. 
+* **GiN** -  Generalized Inverted Index (GIN) .for matching single or multiple keys in a row 
+* **GiST** - A Generalized Search Tree (GiST) provide a way to build a balanced tree structure for storing data. GiST can also be used for full-text search, and it too has a very rich library of contrib modules that use its features. 
 
 ## Links and References 
 * Official [Plsql Commands](http://www.postgresql.org/docs/current/static/sql-commands.html)
