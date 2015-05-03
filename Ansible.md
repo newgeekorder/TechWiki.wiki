@@ -142,3 +142,17 @@ shell module allow you to execute a command as well as  redirection, pipes, or j
 $ ansible machinename -m shell -a '/opt/fancyapp/bin/installer.sh > 
 /var/log/fancyappinstall.log creates=/var/log/fancyappinstall.log' 
 ```
+
+## Using Ansible Playbooks 
+Yaml defined files are used to manage more complex and repetitive commands. The Yaml file can have the following sections 
+
+```
+hosts:
+users:
+vars:
+tasks:
+```
+
+
+
+
