@@ -19,6 +19,8 @@ Ansible uses server configuration files in _/etc/ansible_
 * ping 
 * setup - get server configuration 
 * file - get or modify a file 
+* copy - copy a file to the sever
+* command - execute a remote command on the server 
 
 ### Ping
 The servers can be ping'd 
@@ -106,3 +108,6 @@ localhost | success >> {
     "uid": 0
 }
 ```
+
+### Copy 
+### Command
