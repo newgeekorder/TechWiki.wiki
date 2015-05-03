@@ -20,7 +20,7 @@ Welcome to the TechWiki wiki!
 * [[Social Media Mgt]]
 
 ==== DevOps ====
-* [[Chef]], [[Vagrant]]
+* [[Chef]], [[Vagrant]], [[Ansible]], [[Puppet]]
 
 
 ==== Networking ====
