@@ -14,3 +14,16 @@ it can also be installed from source from github.
 
 ## Configuration 
 Ansible uses server configuration files in _/etc/ansible_
+
+## Getting Started 
+The servers can be ping'd 
+```
+$  ansible  localhost  -u root -k -m ping 
+```
+You will be prompted to the SSH password: and if the the message succeeds one should see 
+```
+localhost | success >> {
+    "changed": false,
+    "ping": "pong"
+}
+```
