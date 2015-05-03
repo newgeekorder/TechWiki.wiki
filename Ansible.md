@@ -1,0 +1,13 @@
+Back [[Home]]
+
+## Ansible 
+Ansible is a configuration/devOps tool that can be used to manage a range of servers and deployments
+* Ansible only needs to be installed on the machines that you use to manage your 
+infrastructure. It does not need a client.
+
+## Installation 
+Ansible is based on python and can be installed using the python package manager _pip_. Ansible is python compiled and needs python3-devel installed 
+```
+ sudo pip install ansible 
+```
+it can also be installed from source from github.
