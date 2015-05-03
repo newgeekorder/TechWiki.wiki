@@ -17,7 +17,8 @@ Ansible uses server configuration files in _/etc/ansible_
 
 ## Getting Started 
 * ping 
-* get server configuration 
+* setup - get server configuration 
+* file - get or modify a file 
 
 ### Ping
 The servers can be ping'd 
@@ -84,4 +85,24 @@ localhost | success >> {
             "splash": "silent"                                                                                   
         },                                         
 etc. etc 
+```
+### File command/module
+
+* file without arguments returns he file contents  
+``` 
+$ ansible machinename -u root -k -m file -a 'path=/etc/fstab' 
+```
+returns 
+```
+localhost | success >> {
+    "changed": false,
+    "gid": 0,
+    "group": "root",
+    "mode": "0644",
+    "owner": "root",
+    "path": "/etc/fstab",
+    "size": 1418,
+    "state": "file",
+    "uid": 0
+}
 ```
