@@ -27,3 +27,8 @@ localhost | success >> {
     "ping": "pong"
 }
 ```
+
+* if you have SSH key set up for the remote system then then leave off the  ```-k```
+* To use a specific username it can be configuring 
+** per host basis 
+** global Ansible configuration in  _/etc/ansible/ansible.cfg_ and change _[defaults]_ section. 
