@@ -63,7 +63,7 @@ ansible machinename -u root -k -m setup
 This will return a long list of information 
 
 ```
-ocalhost | success >> {
+localhost | success >> {
     "ansible_facts": {
         "ansible_all_ipv4_addresses": [
             "172.17.42.1",
