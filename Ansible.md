@@ -16,6 +16,10 @@ it can also be installed from source from github.
 Ansible uses server configuration files in _/etc/ansible_
 
 ## Getting Started 
+* ping 
+* get server configuration 
+
+### Ping
 The servers can be ping'd 
 ```
 $  ansible  localhost  -u root -k -m ping 
@@ -49,3 +53,10 @@ site02
 db01 ansible_ssh_user=fred ansible_ssh_private_key_file=/home/fred/.ssh.id_rsa bastion    
 ```
  
+## Get Server configuration 
+
+This setup module connects to the configured node, gathers data about the system, and then returns those values.
+
+```
+ansible machinename -u root -k -m setup 
+```
