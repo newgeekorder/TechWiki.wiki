@@ -11,3 +11,6 @@ Ansible is based on python and can be installed using the python2 package manage
  sudo pip2 install ansible 
 ```
 it can also be installed from source from github.
+
+## Configuration 
+Ansible uses server configuration files in _/etc/ansible_
