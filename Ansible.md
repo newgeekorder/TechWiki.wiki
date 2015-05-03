@@ -32,3 +32,20 @@ localhost | success >> {
 * To use a specific username it can be configuring 
  * per host basis 
  * global Ansible configuration in  _/etc/ansible/ansible.cfg_ and change _[defaults]_ section. 
+
+_An example to configure and configured username, password and ssh port_
+``` 
+[webservers]     
+site01 ansible_ssh_user=root    
+site02 ansible_ssh_user=daniel      
+site01-dr ansible_ssh_host=site01.dr ansible_ssh_port=65422      
+```
+
+_An example user and private key location_
+```
+[production]     
+site01      
+site02      
+db01 ansible_ssh_user=fred ansible_ssh_private_key_file=/home/fred/.ssh.id_rsa bastion    
+```
+ 
