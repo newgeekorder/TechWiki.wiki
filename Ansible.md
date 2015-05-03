@@ -154,6 +154,8 @@ tasks:
 handlers:
 ```
 
-
+## Links and References 
+* Example playbooks https://github.com/ansible/ansible-examples
+* Official repository of playbooks https://galaxy.ansible.com/
 
 
