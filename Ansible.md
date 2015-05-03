@@ -154,8 +154,14 @@ tasks:
 handlers:
 ```
 
+## Ansible repository - Galaxy 
+The ansible-galaxy can be used to retrive playbooks from the Galaxy repository
+```
+ansible-galaxy install alexanderjardim.tomcat
+```
+
+
 ## Links and References 
 * Example playbooks https://github.com/ansible/ansible-examples
 * Official repository of playbooks https://galaxy.ansible.com/
-
 
