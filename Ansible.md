@@ -60,3 +60,28 @@ This setup module connects to the configured node, gathers data about the system
 ```
 ansible machinename -u root -k -m setup 
 ```
+This will return a long list of information 
+
+```
+ocalhost | success >> {
+    "ansible_facts": {
+        "ansible_all_ipv4_addresses": [
+            "172.17.42.1",
+            "192.168.0.5"
+        ],
+        "ansible_all_ipv6_addresses": [
+            "fe80::2677:3ff:fe52:b67c"                                                                           
+        ],                                                                                                       
+        "ansible_architecture": "x86_64",                                                                        
+        "ansible_bios_date": "11/29/2011",                                                                       
+        "ansible_bios_version": "8CET51WW (1.31 )",                                                              
+        "ansible_cmdline": {                                                                                     
+            "BOOT_IMAGE": "/boot/vmlinuz-3.16.7-7-desktop",                                                      
+            "quiet": true,                                                                                       
+            "resume": "/dev/disk/by-uuid/b513c1dc-927d-409d-9249-a81571b55dfd",                                  
+            "root": "UUID=30a1f145-c23c-419a-a92c-aec2d718e250",                                                 
+            "showopts": true,                                                                                    
+            "splash": "silent"                                                                                   
+        },                                         
+etc. etc 
+```
