@@ -110,4 +110,17 @@ localhost | success >> {
 ```
 
 ### Copy 
+The *copy* module takes a file on the controller machine, copies it to the managed machine, and sets the attributes 
+
+For example, to copy the _/etc/fstab_ file to _/tmp_ on the managed machine, you will use the following command: 
+ 
+```
+$ ansible machinename -m copy -a 'path=/tmp/fstab mode=0700 owner=root' 
+```
+
 ### Command
+Command that will run any arbitrary command on the managed machine.
+
+```
+ ansible machinename -m command -a 'rm -rf /tmp/testing removes=/tmp/testing' 
+```
