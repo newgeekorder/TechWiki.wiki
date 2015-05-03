@@ -151,6 +151,7 @@ hosts:
 users:
 vars:
 tasks:
+handlers:
 ```
 
 
