@@ -21,6 +21,7 @@ Ansible uses server configuration files in _/etc/ansible_
 * file - get or modify a file 
 * copy - copy a file to the sever
 * command - execute a remote command on the server 
+* shell - execute command as a shell 
 
 ### Ping
 The servers can be ping'd 
@@ -132,4 +133,12 @@ localhost | skipped
 Otherwise, if the file did exist, it will look as follows: 
 ``` 
 ansibletest | success | rc=0 >> 
+```
+
+### Shell 
+
+shell module allow you to execute a command as well as  redirection, pipes, or job backgrounding. 
+``` 
+$ ansible machinename -m shell -a '/opt/fancyapp/bin/installer.sh > 
+/var/log/fancyappinstall.log creates=/var/log/fancyappinstall.log' 
 ```
