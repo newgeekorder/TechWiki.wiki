@@ -122,5 +122,14 @@ $ ansible machinename -m copy -a 'path=/tmp/fstab mode=0700 owner=root'
 Command that will run any arbitrary command on the managed machine.
 
 ```
- ansible machinename -m command -a 'rm -rf /tmp/testing removes=/tmp/testing' 
+ ansible localhost -m command -a 'rm -rf /tmp/testing removes=/tmp/testing' 
+```
+
+If there is no file or directory named /tmp/testing, the command output will indicate that it was skipped, as follows: 
+``` 
+localhost | skipped 
+``` 
+Otherwise, if the file did exist, it will look as follows: 
+``` 
+ansibletest | success | rc=0 >> 
 ```
