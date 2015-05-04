@@ -45,6 +45,8 @@ iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 800
 
 ## Running with Apache Web Server 
 
+Apache2 configuration is usually in ```\etc\apache2\``` this may point to ```/srv/www/htdocs```
+
 .htaccess magic:
 ```
     # This is the .htaccess file in our document root.
