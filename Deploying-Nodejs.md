@@ -47,6 +47,11 @@ iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 800
 
 Apache2 configuration is usually in ```\etc\apache2\``` this may point to ```/srv/www/htdocs```
 
+```
+/etc/apache2/default-server.conf
+```
+needed to be updated to allow ```AllowOverride  "All".```
+
 .htaccess magic:
 ```
     # This is the .htaccess file in our document root.
