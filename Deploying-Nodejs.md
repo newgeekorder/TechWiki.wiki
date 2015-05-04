@@ -19,5 +19,5 @@ check process nodejs with pidfile "/var/www/NODEAPP/YOUR_APP.pid"
         request /
         with timeout 10 seconds
         then restart
-``
+```
 To get monit started, you'll also need to change /etc/default/monit so that it contains the line 'startup=1'.
