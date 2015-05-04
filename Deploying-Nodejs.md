@@ -22,6 +22,18 @@ check process nodejs with pidfile "/var/www/NODEAPP/YOUR_APP.pid"
 ```
 To get monit started, you'll also need to change /etc/default/monit so that it contains the line 'startup=1'.
 
+## PM2
+
+Another useful option is PM2, which is a process manager for Node.js applications. PM2 provides an easy way to manage and daemonize applications (run them as a service).
+```
+sudo npm install pm2 -g
+```
+
+Then to start the application in the background: 
+```
+pm2 start hello.js
+```
+
 ## Security 
 
 One option but probably not the  best way is to route data via the IPTable configuration 
