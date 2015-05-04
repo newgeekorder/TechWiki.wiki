@@ -51,7 +51,9 @@ In apache2 modify the _/etc/sysconfig/apache2_ installing
 
 * restart the apache2 server with ```sudo /etc/init.d/apache2 reload```
 * You can check which modules are loaded with ```sudo /usr/sbin/apache2ctl -M```
+* then one can modify and add to the bottom of ```sudo vim default-server.conf```
  
+something like the following
 
 ```
 <VirtualHost 109.74.199.47:80>
