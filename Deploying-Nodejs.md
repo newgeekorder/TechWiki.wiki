@@ -30,3 +30,24 @@ As we don't want to run our node proxy as root, we can use an IPTables rule whic
 ```
 iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 800
 ```
+
+## Running with Apache Web Server 
+
+.htaccess magic:
+```
+    # This is the .htaccess file in our document root.
+    Options +FollowSymLinks -Indexes -MultiViews
+    
+    <IfModule mod_rewrite.c>        
+        RewriteEngine on
+        
+        # Simple URL redirect:
+        RewriteRule ^test.html$ http://arguments.callee.info:8000/test/ [P]
+        
+        # More complicated (the user sees only "benchmark.html" in their address bar)
+        RewriteRule ^benchmark.html$ http://arguments.callee.info:8000/node?action=benchmark [P]
+        
+        # Redirect a whole subdirectory:
+        RewriteRule ^node/(.+) http://arguments.callee.info:8000/$1 [P]       
+    </IfModule>
+```
