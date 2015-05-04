@@ -45,30 +45,32 @@ iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 800
 
 ## Running with Apache Web Server 
 
-Apache2 configuration is usually in ```\etc\apache2\``` this may point to ```/srv/www/htdocs```
+In apache2 modify the _/etc/sysconfig/apache2_ installing
+* proxy 
+* proxy_http
+
+* restart the apache2 server with ```sudo /etc/init.d/apache2 reload```
+* You can check which modules are loaded with ```sudo /usr/sbin/apache2ctl -M```
+ 
 
 ```
-/etc/apache2/default-server.conf
-```
-needed to be updated to allow ```AllowOverride  "All".```
-
-.htaccess magic:
-```
-    # This is the .htaccess file in our document root.
-    Options +FollowSymLinks -Indexes -MultiViews
-    
-    <IfModule mod_rewrite.c>        
-        RewriteEngine on
-        
-        # Simple URL redirect:
-        RewriteRule ^test.html$ http://arguments.callee.info:8000/test/ [P]
-        
-        # More complicated (the user sees only "benchmark.html" in their address bar)
-        RewriteRule ^benchmark.html$ http://arguments.callee.info:8000/node?action=benchmark [P]
-        
-        # Redirect a whole subdirectory:
-        RewriteRule ^node/(.+) http://arguments.callee.info:8000/$1 [P]       
-    </IfModule>
+<VirtualHost 109.74.199.47:80>
+    ServerAdmin davy.brion@thatextramile.be
+    ServerName thatextramile.be
+    ServerAlias www.thatextramile.be
+ 
+    ProxyRequests off
+ 
+    <Proxy *>
+        Order deny,allow
+        Allow from all
+    </Proxy>
+ 
+    <Location />
+        ProxyPass http://localhost:3000/
+        ProxyPassReverse http://localhost:3000/
+    </Location>
+</VirtualHost>
 ```
 
 ## Set Up Reverse Proxy Server with Nginx 
