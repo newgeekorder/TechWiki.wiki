@@ -21,3 +21,12 @@ check process nodejs with pidfile "/var/www/NODEAPP/YOUR_APP.pid"
         then restart
 ```
 To get monit started, you'll also need to change /etc/default/monit so that it contains the line 'startup=1'.
+
+## Security 
+
+One option but probably not the  best way is to route data via the IPTable configuration 
+
+As we don't want to run our node proxy as root, we can use an IPTables rule which will send all of the port 80 traffic over to our proxy. To do so, enter this into your terminal:
+```
+iptables -t nat -I PREROUTING -p tcp --dport 80 -j REDIRECT --to-port 800
+```
