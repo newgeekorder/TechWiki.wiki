@@ -3,6 +3,8 @@ Welcome to the TechWiki wiki!
 * [[Dart Language Notes]]
 * [[Dart Web Application]]
 
+==== Languages ====
+* [[Python]] and python for finance 
 
 ==== Javascript ==== 
 * [[Javascript Notes]]
