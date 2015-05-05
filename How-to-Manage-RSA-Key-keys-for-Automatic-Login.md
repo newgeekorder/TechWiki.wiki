@@ -1,10 +1,7 @@
-How to Use RSA Key for SSH Authentication
-
+## How to Use RSA Key for SSH Authentication 
+_and login to remote services without password_
 
 RSA keys allow secure, authenticated remote access, file transfer, and command execution without having to remember passwords for each individual host you connect.
-
-The ```$HOME/.ssh/authorized_keys``` file contains the RSA keys allowed for RSA authentication. 
-Each line contains one key, which consists of the following fields: options, bits, exponent, modulus and comment. The first field is optional, bits, exponent and modulus fields give the RSA key and the last field isn't used at all in the authentication process, but it will be somewhat convenient to the user, for instance to know which key is for which machine.
 
 ## Ssh Prerequisite 
 Before we start, make sure your computer has a ssh client installed and the remote Linux system has ssh installed and sshd running, with RSA authentication enabled (RSAAuthentication yes in /etc/ssh/sshd_config).
@@ -24,7 +21,9 @@ Enter passphrase (empty for no passphrase):
 
 Enter same passphrase again:
 ```
-(The password you enter here will need to be entered every time you use the RSA key but fortunately, you can set NO passphrase by pressing Enter. However, the upside is that you only have to remember this one passphrase for all the systems you access via RSA authentication and you can change the passhrase later with "ssh-keygen -p".)
+You have a choice here to 
+* enter no password and use this key for password less login 
+* enter a password to use the same password across all servers you upload the key to
 
 Your identification has been saved in /root/.ssh/id_rsa.
 
