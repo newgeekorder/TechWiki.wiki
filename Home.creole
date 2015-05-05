@@ -24,6 +24,7 @@ Welcome to the TechWiki wiki!
 ==== DevOps ====
 * [[Chef]], [[Vagrant]], [[Ansible]], [[Puppet]]
 * [[Deploying Nodejs]]
+* [[Manage keys for Automatic Login]]
 
 ==== Networking ====
 * [[Software Defined Networking]]
