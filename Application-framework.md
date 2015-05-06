@@ -1,7 +1,7 @@
 Back [[Home]]
 
 
-* [[ Sprotcore]] (http://sproutcore.com/) client side mvc
+* [ Sprotcore](http://sproutcore.com/) client side mvc
 * [[ RightJS ]](http://rightjs.org/ )
 * [[ AngularJS]]( http://angularjs.org)) - [[AngularJs Notes]]
 * [[ ActiveJS]] ( http://activejs.org/)
