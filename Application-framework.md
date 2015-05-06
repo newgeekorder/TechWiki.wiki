@@ -11,7 +11,7 @@ Back [[Home]]
 * [ ember.js ]( http://emberjs.com/)) like angularjs, moustache templating and data binding. 
 
 ## Client and Server - Javascript frameworks  
-* [Meteor ]( https://www.meteor.com/main ) - node.js currently under rewrite to regain popularity
+* [[Meteor]] - a mongodb stack with good cli and data binding 
 * [Nowjs ]( http://nowjs.org/ ) slow site doesn't inspire confidence :-) 
 * [[Mean]]
 * [[loopback.io]]
