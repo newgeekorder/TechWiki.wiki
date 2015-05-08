@@ -11,3 +11,7 @@ The tests are written in JavaScript that allows you to stay in Javascript while 
 Mocha is a node.js javascript test framework 
 
 ### Mocha Testing with Typescript 
+
+## Links and References 
+* [Joyent list of node test frameworks](https://github.com/joyent/node/wiki/modules#testing)
+* [Testing in Nodejs with Mocha](http://brianstoner.com/blog/testing-in-nodejs-with-mocha/)
