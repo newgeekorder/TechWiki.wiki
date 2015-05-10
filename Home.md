@@ -44,8 +44,8 @@ Welcome to the TechWiki wiki!
 * [[nosupportlinuxhosting | https://www.nosupportlinuxhosting.com]] $1 per month
 * [[http://www.bytemark.co.uk/]] £10 pm (Damian uses)
 
-== Functional Languages ==
+## Functional Languages 
 * [[elixir notes]] 
 
-== Working with Ricston ==
+## Working with Ricston 
 * [[Associates]]
