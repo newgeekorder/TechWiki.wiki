@@ -3,40 +3,40 @@ Welcome to the TechWiki wiki!
 * [[Dart Language Notes]]
 * [[Dart Web Application]]
 
-==== Languages ====
+## Languages 
 * [[Python]] and python for finance 
 
-==== Javascript ==== 
+## Javascript  
 * [[Javascript Notes]]
 * [[Application Framework]] including [[AngularJs Notes]]
 * [[Javascript Testing]] zombie.js, mocha
 * [[Javascript Libraries]] including grunt
 
-=== Java Web Frameworks ====
+### Java Web Frameworks 
 
  | - [[Zk Notes]] \\ - [[ZK 7 Notes]]   | [[https://pbs.twimg.com/profile_images/1370461773/ZK_new_logo_normal.png|description]] | 
 
 * [[Responsive Layout]] Bootstrap etc. 
 * Web Development [[Tools]]
 
-==== Social Media =====
+## Social Media =
 * [[Social Media Mgt]]
 
-==== DevOps ====
+## DevOps 
 * [[Chef]], [[Vagrant]], [[Ansible]], [[Puppet]]
 * [[Deploying Nodejs]]
 * [[Manage keys for Automatic Login]]
 
-==== Networking ====
+## Networking 
 * [[Software Defined Networking]]
 
-==== Databases ====
+## Databases 
 * [[postgreSql]]
 
-==== Big Data ====
+## Big Data 
 * [[MongoDb]]
 
-==== Hosting ====
+## Hosting 
 * [[linode.com | http://linode.com]] linux hosting 
 * [[tagadab | http://www.tagadab.com/ ]] uk hosting similar price £14  pm
 * heruko - $35 a month
@@ -46,3 +46,6 @@ Welcome to the TechWiki wiki!
 
 == Functional Languages ==
 * [[elixir notes]] 
+
+== Working with Ricston ==
+* [[Associates]]
