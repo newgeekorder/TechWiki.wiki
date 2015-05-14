@@ -17,3 +17,8 @@ if (Meteor.isServer) {
 }
 ```
 
+## Meteor Presentations
+
+<center>
+<iframe src="https://docs.google.com/presentation/d/1m0k2XTypEvzbvEOH6NK63XboHwry7r6EyRfElbnNhy8/embed?start=false&loop=false&delayms=3000" frameborder="0" width="580" height="399" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+</center>
