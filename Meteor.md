@@ -190,7 +190,7 @@ To update iron:router to the latest version you can use the meteor update comman
 
 Basic routing:
 
-<code javascript>
+``` javascript
 Create some routes in a client/server JavaScript file:
 
 Router.route('/', function () {
@@ -214,7 +214,8 @@ Meteor. They have a http package of their own, you won't need the custom XHR tha
 Meteor.http.get(url, [options], [asyncCallback])
 ``` 
 
-that can also be used with [[https://atmospherejs.com/iron/router | Iron Router]]
+that can also be used with (Iron router)[[https://atmospherejs.com/iron/router]]
+
 ## Deploying Meteor 
 Build and deploy to nodejs or look at 
 
@@ -222,7 +223,7 @@ Build and deploy to nodejs or look at
 
 
 ## Testing Meteor 
-*  [[https://github.com/meteor-velocity/velocity | Velocity]] the official Meteor test framework 
+*  [Velocity](https://github.com/meteor-velocity/velocity) the official Meteor test framework 
 ## Debugging Node and Meteor
 
 To debug meteor app in IDE on server side, you can do following:
@@ -240,13 +241,13 @@ Remote path : app
 ```
 https://youtrack.jetbrains.com/issue/WEB-6264
 ## Social Apps
-* [[https://developer.linkedin.com/user | Linkedin developer]] sites including the registered api key 
+* [Linkedin developer](https://developer.linkedin.com/user) sites including the registered api key 
 * Description of [[https://developer.linkedin.com/documents/authentication | linkedin authentication]]
 
 
 ## Misc 
-* [[ https://github.com/bitfloor/trader.nodejs | node bitcoin trading app]]
-* another interesting and more sophisticated[[https://github.com/askmike/gekko |  gekko trading ]] platform
+* [node bitcoin trading app](https://github.com/bitfloor/trader.nodejs)
+* another interesting and more sophisticated [gekko trading](https://github.com/askmike/gekko) platform
 ## Node and Java 
 * [[http://nodyn.io/ | Nodyn]] run node inside jvm 
 
