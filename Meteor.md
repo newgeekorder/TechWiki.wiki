@@ -115,6 +115,12 @@ the full Meteor [[http://docs.meteor.com/#/full/mongo_collection | Colleciton ap
 * collection.update - Modify one or more documents in the collection. Returns the number of affected documents.
 * collection.upsert - Modify one or more documents in the collection, or insert one if no matching documents were found. Returns an object with keys numberAffected (the number of documents modified) and insertedId (the unique _id of the document that was inserted, if any).
 * collection.remove - Remove documents from the collection
+Meteor collections have a remove() method. For example, on a Post collection, you can call
+``` javascript 
+Post.remove("3WRHexCGhZdSa3H9L") // remove a post with that mongo '_id' 
+Post.remove({title:"How to Blog"}) // remove a post with that title
+Post.remove({}) // remove every post
+```
 * collection.allow - Allow users to write directly to this collection from client code, subject to limitations you define.
 * collection.deny - Override allow rules.
 
