@@ -3,7 +3,7 @@
 
 The basic javascript app framework is nice and simple 
 
-```
+```javascript
 if (Meteor.isClient) {
 
 // add browser client code here 
@@ -16,12 +16,12 @@ if (Meteor.isServer) {
 }
 ```
 
-the code interacts with the Meteor handlebar like template language callued  [[https://github.com/meteor/meteor/blob/devel/packages/spacebars/README.md | Spacebars]] it has been tailored to produce reactive Meteor templates when compiled. 
+the code interacts with the Meteor handlebar like template language callued  [Spacebars](https://github.com/meteor/meteor/blob/devel/packages/spacebars/README.md) it has been tailored to produce reactive Meteor templates when compiled. 
 
 ## Meteor Template Basics  
 The html part is defined using a template tag 
 
-```
+```html
 <template name="leaderboard">
   Hello World
 </template>
@@ -29,13 +29,13 @@ The html part is defined using a template tag
 
 and the template is displayed anywhere in the html document with 
 
-```
+```html
 {{> leaderboard}}
 ```
 
 For each templates we can have associated functions 
 
-```
+```javascript
 Template.leaderboard.helpers({
 'player': function(){ 
     return "Some other text"
@@ -50,13 +50,13 @@ these functions can be referenced in the template with  %%{{player}}%% and %%{{o
 Bringing the data and template together we can use the %%{{each}}%% function to print collection data 
 In the helper function 
 
-```
+```javascript
 return playerCollection.find();
 ```
 
 and the template 
 
-```
+```html
 {{# each player}}
    {{name}}
 {{/ each}}
@@ -65,7 +65,7 @@ and the template
 ## Events 
 Similar to displaying template data ..events can be configured in templates
 
-```
+```javascript
 Template.leaderboard.events({
 'click': function(){
  // code goes here
@@ -75,7 +75,7 @@ Template.leaderboard.events({
 this is the most generic and clicking anywhere inside the template area triggers the event.
 To narrow the selection you can use jquery like selection on any html fields, div's etc
 
-```
+```html
 <li class="player">
 {{name}}: {{score}}
 </li>
@@ -83,7 +83,7 @@ To narrow the selection you can use jquery like selection on any html fields, di
 
 each item on the list cab be trigged by 
 
-```
+```javascript
 'click .player': function (){
     console.log("You clicked a .player element");  // your event action
 }
@@ -104,7 +104,7 @@ By default Meteor comes with Mongo bindings (see other data options below). To c
 Enter the variable in the chrome Javascript inspector and it should show the variable is a mongo collection 
 We can even enter data through the console 
 
-```
+```javascript
 MyCollection.insert({name: "David", score: 0});
 ```
 
