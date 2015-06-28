@@ -190,9 +190,9 @@ To update iron:router to the latest version you can use the meteor update comman
 
 Basic routing:
 
-``` javascript
 Create some routes in a client/server JavaScript file:
 
+``` javascript
 Router.route('/', function () {
   this.render('MyTemplate');
 });
@@ -210,7 +210,8 @@ Router.route('/items/:_id', function () {
 ## Rest Interfaces 
 
 Meteor. They have a http package of their own, you won't need the custom XHR that lives in our SDK.
-```
+
+``` javascript
 Meteor.http.get(url, [options], [asyncCallback])
 ``` 
 
@@ -219,7 +220,7 @@ that can also be used with (Iron router)[[https://atmospherejs.com/iron/router]]
 ## Deploying Meteor 
 Build and deploy to nodejs or look at 
 
-* [[https://github.com/arunoda/meteor-up  | Meteor-up]] - puppet/chef like automatic deploy to linux servers 
+* [Meteor-up](https://github.com/arunoda/meteor-up) - puppet/chef like automatic deploy to linux servers 
 
 
 ## Testing Meteor 
@@ -228,21 +229,26 @@ Build and deploy to nodejs or look at
 
 To debug meteor app in IDE on server side, you can do following:
 
-# Install NodeJS plugin from the Plugin Repository.
-# Configure $NODE_OPTIONS environment variable to have "–debug=47977" value.
+* Install NodeJS plugin from the Plugin Repository.
+* Configure $NODE_OPTIONS environment variable to have "–debug=47977" value.
 
 To accomplish that you can change directory to your meteor app and launch meteor like this:
-$ NODE_OPTIONS="--debug=47977" meteor 3) Create a Node.js Remote Debug run configuration and fill in the fields:
+```
+$ NODE_OPTIONS="--debug=47977" meteor 3) 
+```
+Create a Node.js Remote Debug run configuration and fill in the fields:
 Host : 127.0.0.1 (host of meteor app running, leave untouched if meteor is running on your local machine)
 Debug port : 47977 (or any other port, it should just stay in sync with $NODE_OPTIONS environment variable configured on step 2)
+
 ```
 Local directory : /path/to/your/meteor/project/.meteor/local/build/app
 Remote path : app
 ```
 https://youtrack.jetbrains.com/issue/WEB-6264
+
 ## Social Apps
 * [Linkedin developer](https://developer.linkedin.com/user) sites including the registered api key 
-* Description of [[https://developer.linkedin.com/documents/authentication | linkedin authentication]]
+* Description of [linkedin authentication](https://developer.linkedin.com/documents/authentication)
 
 
 ## Misc 
@@ -299,7 +305,7 @@ https://youtrack.jetbrains.com/issue/WEB-6264
 
 * Storage Options 
 ** mongo is out of the box 
-** [[http://devblog.me/meteor-redis.html | Meteor Redis]]
+** [Meteor Redis](http://devblog.me/meteor-redis.html)
 
 * MiroService Provider 
-** [[http://magnetic.io/ | Magnetic.io]]
+** [Magnetic.io](http://magnetic.io/)
