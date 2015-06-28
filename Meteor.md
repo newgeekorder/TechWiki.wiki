@@ -92,14 +92,16 @@ each item on the list cab be trigged by
 ### Meteor - Interacting with Data 
 By default Meteor comes with Mongo bindings (see other data options below). To create a simple collection in mongo that is data bound to the Meteor template:
 
+
 ``` javascript
  MyCollection = new Mongo.Collection("my-collection"); 
 ```
 
 * On the server, this sets up a MongoDB collection called my-collection
-* on the client, this creates a cache connected to the server collection. 
+* on the client, this creates a cache connected to the server collection, known as "mini-mongo". Not all of mongo features are supported on client side mongo .. and some have to be called through the server
 
 **Note:** the word "var" is not placed before the variable to make it **global** so we can use it throughout all of our files 
+
 
 Enter the variable in the chrome Javascript inspector and it should show the variable is a mongo collection 
 We can even enter data through the console 
