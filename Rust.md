@@ -116,5 +116,14 @@ let mut s = String::with_capacity(10);   // fixed size
 let s = String::from_str("hello");       // create string object from string literal
 ```
 
+* rust [string object](http://doc.rust-lang.org/std/string/struct.String.html) has a number of the usual expected methods including:
+   * eq
+   * push 
+   * len
+   * contains
+   
+
+
+
 ## Links and References 
 * [Rust Primitives](http://doc.rust-lang.org/std/primitive.str.html)
