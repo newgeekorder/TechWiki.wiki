@@ -106,3 +106,6 @@ the **str** is the most primitive string type
 ```rust
 let s = "Hello, world.";
 ```
+
+## Links and References 
+* [Rust Primitives](http://doc.rust-lang.org/std/primitive.str.html)
