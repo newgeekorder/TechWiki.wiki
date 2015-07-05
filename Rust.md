@@ -56,3 +56,7 @@ bufstream = "0.1"
 filetime = "0.1"
 ```
 
+Creating a new Cargo executable folder 
+```console
+ cargo new hello_world --bin
+```
