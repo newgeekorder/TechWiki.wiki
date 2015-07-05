@@ -62,7 +62,14 @@ Creating a new Cargo executable folder
 ```
 
 ## Rust Variables 
-* Mutability
+* Rust local variables are, by default, 
+* Immutable - meaning that you cannot change their assigned value once give
+* Mutability - must be specifically defined 
+
+```rust 
+let mut foo = 5;
+foo = 6;
+```
 
 Basic variable declarations:
 ```rust
