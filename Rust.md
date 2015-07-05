@@ -123,6 +123,27 @@ let s = String::from_str("hello");       // create string object from string lit
    * contains
    
 
+## Modules and Paths 
+
+The **mod** keyword is used to manage module scope: 
+
+```rust
+mod a {
+    pub fn foo() {}
+}
+mod b {
+    pub fn foo() {
+        super::a::foo(); // call a's foo function
+    }
+}
+```
+- and the keyword **super** is used to begin resolution relative to the parent module
+
+Module references 
+```rust
+x;
+x::y::z;
+```
 
 
 ## Links and References 
