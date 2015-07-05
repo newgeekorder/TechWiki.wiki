@@ -2,8 +2,8 @@
 
 
 ## Cargo 
-
-```json
+Basic hello world cargo file 
+```toml
 [package]
 name = "hello_world"
 version ="0.0.1"
@@ -18,3 +18,41 @@ plugin = false
 name = "hello"
 path = "src/hello.rs"
 ```
+
+Cargo dependencies file 
+
+```
+[dependencies]
+advapi32-sys = "0.1"
+curl = "0.2"
+docopt = "0.6"
+env_logger = "0.3"
+filetime = "0.1"
+flate2 = "0.2"
+git2 = "0.2"
+git2-curl = "0.2"
+glob = "0.2"
+kernel32-sys = "0.1"
+libc = "0.1"
+libgit2-sys = "0.2"
+log = "0.3"
+num_cpus = "0.2"
+regex = "0.1"
+registry = { path = "src/registry" }
+rustc-serialize = "0.3"
+semver = "0.1"
+tar = { version = "0.2", features = ["nightly"] }
+term = "0.2"
+threadpool = "0.1"
+time = "0.1"
+toml = "0.1"
+url = "0.2"
+winapi = "0.1"
+
+[dev-dependencies]
+tempdir = "0.3"
+hamcrest = { git = "https://github.com/carllerche/hamcrest-rust.git" }
+bufstream = "0.1"
+filetime = "0.1"
+```
+
