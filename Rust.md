@@ -101,7 +101,7 @@ let complete = &a[..]; // A slice containing all of the elements in a
 ```
 
 ## Strings 
-the **str* is the most primitive string type
+the **str** is the most primitive string type
 
 ```rust
 let s = "Hello, world.";
