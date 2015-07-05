@@ -21,7 +21,7 @@ path = "src/hello.rs"
 
 Cargo dependencies file 
 
-```
+```toml
 [dependencies]
 advapi32-sys = "0.1"
 curl = "0.2"
