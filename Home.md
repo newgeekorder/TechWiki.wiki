@@ -5,6 +5,7 @@ Welcome to the TechWiki wiki!
 
 ## Languages 
 * [[Python]] and python for finance 
+* [[Rust]] 
 
 ## Javascript  
 * [[Javascript Notes]]
