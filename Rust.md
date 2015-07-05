@@ -81,7 +81,7 @@ Other primitives include
 - isize, usize         - size depends on the size of a pointer of the underlying machine, signed or not
 - f32, f64             - floating point integers
 
-### Arrays 
+### Arrays and Slices 
 ```rust 
 let a = [1, 2, 3]; // a: [i32; 3]
 let mut m = [1, 2, 3]; // m: [i32; 3]
@@ -90,4 +90,19 @@ let mut m = [1, 2, 3]; // m: [i32; 3]
 Short hand to initalize an array size, create an array of size 20 will be initialized to 0:
 ```
 let a = [0; 20]; // a: [i32; 20]
+```
+
+**Slices** A ‘slice’ is a reference to (or “view” into) another data structure. They are useful for allowing safe, efficient access to a portion of an array without copying.
+
+```rust 
+let a = [0, 1, 2, 3, 4];
+let middle = &a[1..4]; // A slice of a: just the elements 1, 2, and 3
+let complete = &a[..]; // A slice containing all of the elements in a
+```
+
+## Strings 
+the **str* is the most primitive string type
+
+```rust
+let s = "Hello, world.";
 ```
