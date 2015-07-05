@@ -80,3 +80,9 @@ Other primitives include
 - u8, u16, u32, u64    - unsigned integers
 - isize, usize         - size depends on the size of a pointer of the underlying machine, signed or not
 - f32, f64             - floating point integers
+
+### Arrays 
+```rust 
+let a = [1, 2, 3]; // a: [i32; 3]
+let mut m = [1, 2, 3]; // m: [i32; 3]
+```
