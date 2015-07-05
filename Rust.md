@@ -110,7 +110,7 @@ Rust also has a string Object
 let s = "Hello, world.";
 ```
 A rust string buffer: 
-```
+```rust
 let mut s = String::new();               // string buffer
 let mut s = String::with_capacity(10);   // fixed size
 let s = String::from_str("hello");       // create string object from string literal
