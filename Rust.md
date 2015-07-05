@@ -103,8 +103,17 @@ let complete = &a[..]; // A slice containing all of the elements in a
 ## Strings 
 the **str** is the most primitive string type
 
+Rust also has a string Object 
+
+
 ```rust
 let s = "Hello, world.";
+```
+A rust string buffer: 
+```
+let mut s = String::new();               // string buffer
+let mut s = String::with_capacity(10);   // fixed size
+let s = String::from_str("hello");       // create string object from string literal
 ```
 
 ## Links and References 
