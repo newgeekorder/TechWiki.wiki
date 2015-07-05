@@ -60,3 +60,16 @@ Creating a new Cargo executable folder
 ```console
  cargo new hello_world --bin
 ```
+
+## Rust Variables 
+* Mutability
+
+Basic variable declarations:
+```rust
+let foo = 5
+```
+- rust compiler infers the type of of the declaration however explicit typing can be also provided
+
+```rust
+let foo: int = 5;
+```
