@@ -86,3 +86,8 @@ Other primitives include
 let a = [1, 2, 3]; // a: [i32; 3]
 let mut m = [1, 2, 3]; // m: [i32; 3]
 ```
+
+Short hand to initalize an array size, create an array of size 20 will be initialized to 0:
+```
+let a = [0; 20]; // a: [i32; 20]
+```
