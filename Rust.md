@@ -149,3 +149,4 @@ x::y::z;
 ## Links and References 
 * [Rust Primitives](http://doc.rust-lang.org/std/primitive.str.html)
 * [Rust Language Refernece](http://doc.rust-lang.org/reference.html)
+* [Rust Playpen](https://play.rust-lang.org)
