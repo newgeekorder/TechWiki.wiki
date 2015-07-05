@@ -71,5 +71,12 @@ let foo = 5
 - rust compiler infers the type of of the declaration however explicit typing can be also provided
 
 ```rust
-let foo: int = 5;
+let x: int = 5;      // int 
+let y: bool = false; // boolean 
+let z: char = 'x';   // char
 ```
+Other primitives include 
+- i8, i16, i32, i64    - integer sizes 
+- u8, u16, u32, u64    - unsigned integers
+- isize, usize         - size depends on the size of a pointer of the underlying machine, signed or not
+- f32, f64             - floating point integers
