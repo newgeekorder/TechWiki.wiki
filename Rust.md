@@ -66,15 +66,17 @@ Creating a new Cargo executable folder
 * Immutable - meaning that you cannot change their assigned value once give
 * Mutability - must be specifically defined 
 
+Basic variable declarations:
+```rust
+let foo = 5
+```
+and for mutable variables 
+
 ```rust 
 let mut foo = 5;
 foo = 6;
 ```
 
-Basic variable declarations:
-```rust
-let foo = 5
-```
 - rust compiler infers the type of of the declaration however explicit typing can be also provided
 
 ```rust
@@ -94,7 +96,7 @@ let a = [1, 2, 3]; // a: [i32; 3]
 let mut m = [1, 2, 3]; // m: [i32; 3]
 ```
 
-Short hand to initalize an array size, create an array of size 20 will be initialized to 0:
+Short hand to initialize an array size, create an array of size 20 will be initialized to 0:
 ```
 let a = [0; 20]; // a: [i32; 20]
 ```
@@ -128,7 +130,27 @@ let s = String::from_str("hello");       // create string object from string lit
    * push 
    * len
    * contains
-   
+
+## Functions 
+
+Rust functions are pretty standard compared with other languages 
+
+```rust 
+fn foo(v: T) { 
+```
+The key aspect is around the Rust memory management where the parameters passed may be 
+- copied and owned by the function 
+```rust 
+fn foo(v: T) { 
+```
+- shared by the calling code and thememory borrowed 
+``` rust 
+fn foo(v: &T) { 
+```
+- borrowed by the function and allowed to mutate it 
+```rust 
+fn foo(v: &mut T) {
+```
 
 ## Modules and Paths 
 
@@ -152,8 +174,11 @@ x;
 x::y::z;
 ```
 
+## Threading 
+
 
 ## Links and References 
 * [Rust Primitives](http://doc.rust-lang.org/std/primitive.str.html)
 * [Rust Language Refernece](http://doc.rust-lang.org/reference.html)
 * [Rust Playpen](https://play.rust-lang.org)
+* [Rust Tutorial with Java Versions]](https://aml3.github.io/RustTutorial/html/01.html)
