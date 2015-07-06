@@ -179,6 +179,7 @@ x::y::z;
 
 ## Links and References 
 * [Rust Primitives](http://doc.rust-lang.org/std/primitive.str.html)
+* [[Rust Std Library]](http://static.rust-lang.org/doc/master/std/index.html) package 
 * [Rust Language Refernece](http://doc.rust-lang.org/reference.html)
 * [Rust Playpen](https://play.rust-lang.org)
 * [Rust Tutorial with Java Versions]](https://aml3.github.io/RustTutorial/html/01.html)
