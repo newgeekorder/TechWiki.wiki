@@ -15,8 +15,8 @@ Welcome to the TechWiki wiki!
 * [[Javascript Libraries]] including grunt
 
 ### Java Web Frameworks 
-
- | - [[Zk Notes]] \\ - [[ZK 7 Notes]]   | [[https://pbs.twimg.com/profile_images/1370461773/ZK_new_logo_normal.png|description]] | 
+- [[Zk Notes]] 
+- [[SpringBoot]]
 
 * [[Responsive Layout]] Bootstrap etc. 
 * Web Development [[Tools]]
