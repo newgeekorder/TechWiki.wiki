@@ -173,8 +173,46 @@ Module references
 x;
 x::y::z;
 ```
+## Core Modules 
+* [[Collections]](http://static.rust-lang.org/doc/master/std/collections/index.html)
 
-## Threading 
+## Macros - common static methods 
+* **assert!**- Ensure that a boolean expression is true at runtime.
+* **assert_eq!	Asserts that two expressions are equal to each other.
+* **cfg!	Boolean evaluation of configuration flags.
+* **column!	A macro which expands to the column number on which it was invoked.
+* **concat!	Concatenates literals into a static string slice.
+* **concat_idents!	Concatenate identifiers into one identifier.
+* **debug_assert!	Ensure that a boolean expression is true at runtime.
+* **debug_assert_eq!	Asserts that two expressions are equal to each other, testing equality in both directions.
+* **env!	Inspect an environment variable at compile time.
+* **file!	A macro which expands to the file name from which it was invoked.
+* **format!	Use the syntax described in std::fmt to create a value of type String. See std::fmt for more information.
+* **format_args!	The core macro for formatted string creation & output.
+* **include!	Parse the current given file as an expression.
+* **include_bytes!	Includes a file as a byte slice.
+* **include_str!	Includes a utf8-encoded file as a string.
+* **line!	A macro which expands to the line number on which it was invoked.
+* **module_path!	Expands to a string that represents the current module path.
+* **option_env!	Optionally inspect an environment variable at compile time.
+* **panic!	The entry point for panic of Rust threads.
+* **print!	Macro for printing to the standard output.
+* **println!	Macro for printing to the standard output.
+* **scoped_thread_local!	Declare a new scoped thread local storage key.
+* **select!	A macro to select an event from a number of receivers.
+* **stringify!	A macro which stringifies its argument.
+* **thread_local!	Declare a new thread local storage key of type std::thread::LocalKey.
+* **try!	Helper macro for unwrapping Result values while returning early with an error if the value of the expression is Err. Can only be used in functions that return Result because of the early return of Err that it provides.
+unimplemented!	A standardised placeholder for marking unfinished code. It panics with the message "not yet implemented" when executed.
+* **unreachable!	A utility macro for indicating unreachable code.
+* **vec!	Creates a Vec containing the arguments.
+* **write!	Use the format! syntax to write data into a buffer of type &mut Write. See std::fmt for more information.
+* **writeln!	Equivalent to the write! macro, except that a newline is appended after the message is written.
+
+## Threading and Channels 
+* The [[thread]](http://static.rust-lang.org/doc/master/std/thread/index.html) module contains Rust's threading abstractions. 
+* [[sync]](http://static.rust-lang.org/doc/master/std/sync/index.html) contains further primitive shared memory types, including:
+   *  [[atomic]](http://static.rust-lang.org/doc/master/std/sync/atomic/index.html) and [[mpsc]](http://static.rust-lang.org/doc/master/std/sync/mpsc/index.html) , which contains the channel types for message passing.
 
 
 ## Links and References 
