@@ -11,6 +11,7 @@ Spring Boot includes auto-configuration support for the following templating eng
 *  Templates will be picked up automatically from ```src/main/resources/templates```.
 
 ### Dev and Automatic restart
+As part of spring boot 1.3 July 2015 currenly only in the dev repo ```http://repo.springsource.org/milestone/```
 Applications that use ```spring-boot-devtools``` will automatically restart whenever files on the classpath change. 
 
 ```
@@ -21,6 +22,14 @@ Applications that use ```spring-boot-devtools``` will automatically restart when
     </dependency>
 </dependencies>
 ```
+
+1.3 also provides 
+- Extensive caching support for EhCache, Hazelcast, Infinispan, Redis, Guava or any compliant JSR-107 (JCache) implementation. Cache metric information is now also exposed via the actuator (when the underlying technology supports it).
+- Improved metrics support, include export and aggregation features and big performance improvements if you’re using Java 8.
+- Fully executable JARs for Linux based operating systems, including “service” support. Starting a Boot application as a Linux service is now as easy as typing: sudo ln -s /var/myapp/myapp.jar /etc/init.d/myapp.
+- Additional OAuth2 Support, including @EnableAuthorizationServer, @EnableResourceServer and @EnableOAuth2Client annotations.
+- New HealthEndpoints for Elasticsearch, Email and JMS.
+- Maven start and stop goals to help with integration testing.
 
 ## Links and Reference 
 * [Spring Boot Docs](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/index.html)
