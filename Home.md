@@ -37,6 +37,7 @@ Welcome to the TechWiki wiki!
 
 ## Big Data 
 * [[MongoDb]]
+* data cleansing with [[OpenRefine]](https://github.com/OpenRefine/OpenRefine)
 
 ## Apis
 * [[Google Api's]] and means of integration 
