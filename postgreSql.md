@@ -155,9 +155,13 @@ There are several modifiers that can be put at the end of a non-star label in lq
 
 
 ## Key Value Store - hstore 
-Like the tree implementaton there is a 
+This module implements the hstore data type for storing sets of key/value pairs within a single PostgreSQL value.
+
+This can be useful in various scenarios, such as rows with many attributes that are rarely examined, or semi-structured data. Keys and values are simply text strings.
 
 http://www.postgresql.org/docs/current/static/hstore.html
+
+
 
 ## Full Text Search 
 
