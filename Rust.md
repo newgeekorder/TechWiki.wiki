@@ -173,6 +173,15 @@ Module references
 x;
 x::y::z;
 ```
+
+Modules are included with the '''extern''' and '''use''' include keywords 
+By default rust pretends the following modules are include .. as if everything starts with 
+```
+extern crate std;
+use std::prelude::*; 
+```
+
+
 ## Core Modules 
 * [[Collections]](http://static.rust-lang.org/doc/master/std/collections/index.html)
 
@@ -221,3 +230,4 @@ x::y::z;
 * [Rust Language Refernece](http://doc.rust-lang.org/reference.html)
 * [Rust Playpen](https://play.rust-lang.org)
 * [Rust Tutorial with Java Versions]](https://aml3.github.io/RustTutorial/html/01.html)
+* [[Rust for Rubyists]](http://www.rustforrubyists.com/book/chapter-11.html)
