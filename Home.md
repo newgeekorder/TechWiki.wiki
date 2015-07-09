@@ -6,8 +6,8 @@ Welcome to the TechWiki wiki!
 ## Languages 
 * [[Python]] and python for finance 
 * [[Rust]] 
-** [[Rust Json]]
-** [[Rust Web]] - frameworks, templating etc. 
+   * [[Rust Json]]
+   * [[Rust Web]] - frameworks, templating etc. 
 
 ## Javascript  
 * [[Javascript Notes]]
