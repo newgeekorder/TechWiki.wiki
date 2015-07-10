@@ -148,6 +148,21 @@ for var in expression {
     code
 }
 ```
+### if 
+Conditions are pretty normal except they don't need braces 
+
+```rust 
+let x = 5;
+
+if x == 5 {
+    println!("x is five!");
+} else if x == 6 {
+    println!("x is six!");
+} else {
+    println!("x is not five or six :(");
+}
+```
+
 ## Functions 
 
 Rust functions are pretty standard compared with other languages 
