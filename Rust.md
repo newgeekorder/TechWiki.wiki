@@ -152,6 +152,13 @@ fn foo(v: &T) {
 fn foo(v: &mut T) {
 ```
 
+## Exceptions 
+
+'''rust 
+let guess: u32 = match guess.trim().parse() { 
+      Ok(num) => num, 
+      Err(_) => continue, 
+};
 ## Modules and Paths 
 
 The **mod** keyword is used to manage module scope: 
@@ -180,7 +187,6 @@ By default rust pretends the following modules are include .. as if everything s
 extern crate std;
 use std::prelude::*; 
 ```
-
 
 ## Core Modules 
 * [[Collections]](http://static.rust-lang.org/doc/master/std/collections/index.html)
@@ -222,6 +228,8 @@ use std::prelude::*;
 * The [[thread]](http://static.rust-lang.org/doc/master/std/thread/index.html) module contains Rust's threading abstractions. 
 * [[sync]](http://static.rust-lang.org/doc/master/std/sync/index.html) contains further primitive shared memory types, including:
    *  [[atomic]](http://static.rust-lang.org/doc/master/std/sync/atomic/index.html) and [[mpsc]](http://static.rust-lang.org/doc/master/std/sync/mpsc/index.html) , which contains the channel types for message passing.
+
+
 
 
 ## Links and References 
