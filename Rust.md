@@ -132,7 +132,8 @@ let s = String::from_str("hello");       // create string object from string lit
    * contains
 
 ## Conditions and Loops
-
+* for
+* while 
 Rust supports a more groovy-ish looping syntax 
 
 ```rust 
@@ -148,8 +149,22 @@ for var in expression {
     code
 }
 ```
+
+### while 
+
+Is also pretty normal with with optional braces 
+
+```rust 
+let mut x = 1;
+  
+  while ( x < 10 ) {
+    println! ("x is {}", x);
+    x += 1 ;
+  }
+```
+
 ### if 
-Conditions are pretty normal except they don't need braces 
+Conditions are pretty normal except braces are optional 
 
 ```rust 
 let x = 5;
@@ -162,6 +177,13 @@ if x == 5 {
     println!("x is not five or six :(");
 }
 ```
+
+or you can use the more traditional 
+
+```rust 
+if (x == 5 ) { 
+```
+
 
 ## Functions 
 
