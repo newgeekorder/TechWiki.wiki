@@ -211,14 +211,17 @@ fn foo(v: &T) {
 fn foo(v: &mut T) {
 ```
 
-Return types are slightly oddly defined with ```->```
+Function return are odd for 2 reasons 
+* types are slightly oddly defined with ```->```
+* the return line are not terminated with a semi colon 
 
 ```rust 
 fn add_one(x: i32) -> i32 {
-    x + 1;
+    x + 1
 }
 ```
 
+If you do provide a semi-colon the compiler will say  ```consider removing this semicolon:`` but throws and error and does not compile. 
 
 ## Structs 
 Structs are ways to logically group data 
