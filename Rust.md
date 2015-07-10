@@ -210,6 +210,16 @@ fn foo(v: &T) {
 ```rust 
 fn foo(v: &mut T) {
 ```
+
+Return types are slightly oddly defined with ```->```
+
+```rust 
+fn add_one(x: i32) -> i32 {
+    x + 1;
+}
+```
+
+
 ## Structs 
 Structs are ways to logically group data 
 
