@@ -151,6 +151,21 @@ fn foo(v: &T) {
 ```rust 
 fn foo(v: &mut T) {
 ```
+## Structs 
+Structs are ways to logically group data 
+
+```rust
+struct Point {
+    x: i32,
+    y: i32,
+}
+```
+
+Structures can be initalized with :
+
+```rust 
+let mut point = Point3d { x: 0, y: 0, z: 0 };
+```
 
 ## Exceptions 
 
