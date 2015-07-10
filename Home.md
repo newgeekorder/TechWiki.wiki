@@ -6,6 +6,7 @@ Welcome to the TechWiki wiki!
 ## Languages 
 * [[Python]] and python for finance 
 * [[Rust]] 
+   * [[Rust Testing]]
    * [[Rust Json]]
    * [[Rust Web]] - frameworks, templating etc. 
 
