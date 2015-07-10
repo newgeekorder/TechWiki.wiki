@@ -131,6 +131,23 @@ let s = String::from_str("hello");       // create string object from string lit
    * len
    * contains
 
+## Conditions and Loops
+
+Rust supports a more groovy-ish looping syntax 
+
+```rust 
+for x in 0..10 {
+    println!("{}", x); // x: i32
+}
+```
+
+Also loop on a collection 
+
+```rust 
+for var in expression {
+    code
+}
+```
 ## Functions 
 
 Rust functions are pretty standard compared with other languages 
