@@ -154,11 +154,13 @@ fn foo(v: &mut T) {
 
 ## Exceptions 
 
-'''rust 
+```rust 
 let guess: u32 = match guess.trim().parse() { 
       Ok(num) => num, 
       Err(_) => continue, 
 };
+```
+
 ## Modules and Paths 
 
 The **mod** keyword is used to manage module scope: 
