@@ -167,6 +167,27 @@ Structures can be initalized with :
 let mut point = Point3d { x: 0, y: 0, z: 0 };
 ```
 
+Structs (for what ever reason) can also have methods associated (implemented) on them 
+
+```rust
+struct Circle {
+    x: f64,
+    y: f64,
+    radius: f64,
+} 
+
+impl Circle {
+    fn area(&self) -> f64 {
+        std::f64::consts::PI * (self.radius * self.radius)
+    }
+}
+
+fn main() {
+    let c = Circle { x: 0.0, y: 0.0, radius: 2.0 };
+    println!("{}", c.area());
+}
+```
+
 ## Exceptions 
 
 ```rust 
