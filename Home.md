@@ -60,3 +60,6 @@ Welcome to the TechWiki wiki!
 
 ## Video 
 * [[Video Formats]]
+
+## Misc 
+* [JsonPath tester](http://jsonpath.herokuapp.com/?path=$.store.book[*].author)
