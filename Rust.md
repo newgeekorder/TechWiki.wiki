@@ -163,6 +163,11 @@ let mut x = 1;
   }
 ```
 
+you have the option to *break* and *continue* a loop with the usual words of 
+* break
+* continue 
+
+
 ### if 
 Conditions are pretty normal except braces are optional 
 
