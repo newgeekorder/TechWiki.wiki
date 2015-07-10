@@ -213,12 +213,19 @@ fn foo(v: &mut T) {
 
 Function return are odd for 2 reasons 
 * types are slightly oddly defined with ```->```
+* you have a choice of a *return* keyword and line terminated without a colon
 * the return line are not terminated with a semi colon 
 
 ```rust 
 fn add_one(x: i32) -> i32 {
-    x + 1
+    x + 1  // this returns the result 
 }
+```
+
+you could also:
+```rust 
+  return x + 1 // with no semi colon 
+  return x + 1: /// WITH a semi colon 
 ```
 
 If you do provide a semi-colon the compiler will say  ```consider removing this semicolon:`` but throws and error and does not compile. 
