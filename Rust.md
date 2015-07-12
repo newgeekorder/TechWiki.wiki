@@ -267,6 +267,29 @@ fn main() {
 }
 ```
 
+## Collections - HashMaps, Lists 
+
+**HashMaps** are part of ```use std::collections::HashMap;``` 
+
+testing indicates:
+*  in a struct the are initalized with a key and value type 
+
+```rust
+pub struct config {
+	transport : String,
+	hostname : String,
+	output : String,
+	os_config  :  HashMap< String, String>
+}
+```
+
+* in a function we can be more generic 
+
+```rust
+let mut contacts = HashMap::new();
+contacts.insert("Daniel", "798-1364");
+```
+
 ## Exceptions 
 
 ```rust 
@@ -307,6 +330,7 @@ use std::prelude::*;
 
 ## Core Modules 
 * [[Collections]](http://static.rust-lang.org/doc/master/std/collections/index.html)
+
 
 ## Macros - common static methods 
 * **assert!** - Ensure that a boolean expression is true at runtime.
