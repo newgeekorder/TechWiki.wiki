@@ -9,6 +9,7 @@ Welcome to the TechWiki wiki!
    * [[Rust Testing]]
    * [[Rust Json]]
    * [[Rust Web]] - frameworks, templating etc. 
+   * [[Rust finance]]
    * [[Rust binding]]
 
 ## Javascript  
