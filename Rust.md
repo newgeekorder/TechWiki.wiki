@@ -1,5 +1,8 @@
+
+
 # Rust
 
+{:toc}
 
 ## Cargo 
 Basic hello world cargo file 
@@ -230,6 +233,17 @@ you could also:
 
 If you do provide a semi-colon the compiler will say  ```consider removing this semicolon:`` but throws and error and does not compile. 
 
+### Functions returning Multiple items 
+
+I have seen functions listed where there return multiple items 
+
+```rust 
+fn method1(a: &str) -> (String, String) {
+    let res = method2(a);
+    (res.val0(), res.val1())
+}
+```
+
 ## Structs 
 Structs are ways to logically group data 
 
@@ -298,6 +312,14 @@ let guess: u32 = match guess.trim().parse() {
       Err(_) => continue, 
 };
 ```
+
+## Result Matching 
+
+A number of methods return some variation of a ```Result``` object. The output of which can be matched:
+
+```rust 
+```
+
 
 ## Modules and Paths 
 
