@@ -2,7 +2,7 @@
 
 # Rust
 
-{:toc}
+
 
 ## Cargo 
 Basic hello world cargo file 
@@ -388,6 +388,25 @@ use std::prelude::*;
 * **writeln!**	Equivalent to the write! macro, except that a newline is appended after the message is written.
 
 ## Threading and Channels 
+
+* **spawn** The spawn function takes in an owned function (which cannot capture any mutable, shared objects) and runs that function in a new thread:
+
+```rust
+    fn spawn(f: proc())
+```
+
+* **channels** provide a way for spawned tasked to communicate back to their parent:
+
+```rust
+   let (port, chan) : (Port<int>, Chan<int>) = Chan::new();
+   let val = node.head;
+   do spawn {
+      chan.send(f(val));
+   }
+   let newval = port.recv();
+```
+
+
 * The [[thread]](http://static.rust-lang.org/doc/master/std/thread/index.html) module contains Rust's threading abstractions. 
 * [[sync]](http://static.rust-lang.org/doc/master/std/sync/index.html) contains further primitive shared memory types, including:
    *  [[atomic]](http://static.rust-lang.org/doc/master/std/sync/atomic/index.html) and [[mpsc]](http://static.rust-lang.org/doc/master/std/sync/mpsc/index.html) , which contains the channel types for message passing.
