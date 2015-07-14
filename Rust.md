@@ -421,3 +421,4 @@ use std::prelude::*;
 * [Rust Playpen](https://play.rust-lang.org)
 * [Rust Tutorial with Java Versions]](https://aml3.github.io/RustTutorial/html/01.html)
 * [[Rust for Rubyists]](http://www.rustforrubyists.com/book/chapter-11.html)
+* [[Rust Stdx Experiemental]](https://github.com/HubSpot/Singularity) the most promising std extensions 
