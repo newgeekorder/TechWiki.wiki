@@ -313,6 +313,8 @@ let guess: u32 = match guess.trim().parse() {
 };
 ```
 
+There is also a ```try!``` macro as detailed in the [blog](http://blog.burntsushi.net/rust-error-handling/)
+
 ## Closures 
 
 Rust has a number of methods and syntax extensions to indicate what is going on in closures 
