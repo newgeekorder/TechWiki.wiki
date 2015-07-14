@@ -313,6 +313,27 @@ let guess: u32 = match guess.trim().parse() {
 };
 ```
 
+## Closures 
+
+Rust has a number of methods and syntax extensions to indicate what is going on in closures 
+Rust closures work like anonymous functions .. 
+
+```rust 
+let plus_one = |x: i32| x + 1;
+assert_eq!(2, plus_one(1));
+```
+_personally a bit of a pointless use case_
+
+Because Rust only likes to have one code section to have ownership, there is a ```move``` keyword to force the ownership in to the closure 
+
+```rust 
+thread::spawn(move || { p.eat(); 
+}) 
+```
+
+
+
+
 ## Result Matching 
 
 A number of methods return some variation of a ```Result``` object. The output of which can be matched:
