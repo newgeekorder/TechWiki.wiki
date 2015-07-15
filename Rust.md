@@ -195,7 +195,8 @@ if (x == 5 ) {
 
 ## Functions 
 
-Rust functions are pretty standard compared with other languages 
+Rust functions are pretty standard compared with other languages. However complications come in regarding the ownership of passed data. There is a good dog [example of functions and ownership](http://hoverbear.org/2015/07/10/reading-rust-function-signatures/)
+
 
 ```rust 
 fn foo(v: T) { 
