@@ -325,6 +325,20 @@ thread '<main>' panicked at 'called `Option::unwrap()` on a `None` value'
 An unknown error occurred
 ```
 
+Searching faster 
+
+Searching a HashMap<String, ...> with a String can be expensive: if you don't already have one, it requires allocating a new String. We have a work around in the form of find_equiv, which allows you to pass a string literal (and, more generally, any &str) without allocating a new String:
+
+```rust
+use std::collections::HashMap;
+fn main() {
+    let mut mymap = HashMap::new();
+    mymap.insert("foo".to_string(), "bar".to_string());
+    println!("{}", mymap.find_equiv(&"foo"));
+    println!("{}", mymap.find_equiv(&"not there"));
+}
+```
+
 ## Exceptions 
 
 ```rust 
