@@ -305,6 +305,26 @@ let mut contacts = HashMap::new();
 contacts.insert("Daniel", "798-1364");
 ```
 
+HasMap get returns a result object :
+
+```rust
+match myConfig.os_config.get( &"KAFKA_CLIENT_ID".to_string() ){
+			Some(config) => { println! (" got back value {} ", config); },
+			None => { println! ("unknown value ") }
+}
+```
+or one can skip the result object and get the value direct 
+
+```rust 
+ myMap.get(&"hello".to_string()).unwrap() 
+```
+however this does run the risk of throwing an exception for unknown values 
+
+```console
+thread '<main>' panicked at 'called `Option::unwrap()` on a `None` value'
+An unknown error occurred
+```
+
 ## Exceptions 
 
 ```rust 
