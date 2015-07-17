@@ -113,7 +113,7 @@ let complete = &a[..]; // A slice containing all of the elements in a
 ```
 
 ## Strings 
-the **str** is the most primitive string type
+the **str** is the most primitive string type.. technicall a 'slice'
 
 Rust also has a string Object 
 
@@ -133,6 +133,21 @@ let s = String::from_str("hello");       // create string object from string lit
    * push 
    * len
    * contains
+
+
+####  String vs. &str
+The blogged [best practice] (http://smallcultfollowing.com/rust-int-variations/imem-umem/guide-strings.html)
+In general, you should prefer String when you need ownership, and &str when you just need to borrow a string. This is very similar to using Vec<T> vs. &[T], and T vs &T in general.
+
+This means starting off with this:
+```rust
+fn foo(s: &str) {
+```
+and only moving to this:
+```rust 
+fn foo(s: String) {
+```
+If you have good reason. It's not polite to hold on to ownership you don't need, and it can make your lifetimes more complex.
 
 ## Conditions and Loops
 * for
