@@ -147,7 +147,9 @@ and only moving to this:
 ```rust 
 fn foo(s: String) {
 ```
-If you have good reason. It's not polite to hold on to ownership you don't need, and it can make your lifetimes more complex.
+If you have good reason. It's not polite to hold on to ownership you don't need, and it can make your lifetimes more complex. 
+* [str api ](http://smallcultfollowing.com/rust-int-variations/imem-umem/std/str/index.html)
+
 
 ## Conditions and Loops
 * for
