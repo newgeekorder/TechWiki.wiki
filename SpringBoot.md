@@ -34,3 +34,4 @@ Applications that use ```spring-boot-devtools``` will automatically restart when
 ## Links and Reference 
 * [Spring Boot Docs](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/index.html)
 * [Spring Boot Samples](https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples)
+* http://start.spring.io/  - spring boot generator 
