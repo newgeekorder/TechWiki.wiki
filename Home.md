@@ -70,3 +70,6 @@ Welcome to the TechWiki wiki!
 
 ## Misc 
 * [JsonPath tester](http://jsonpath.herokuapp.com/?path=$.store.book[*].author)
+
+## Linux
+* [[Suse Notes]]
