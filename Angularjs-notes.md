@@ -1,13 +1,14 @@
-Back [Home) see also [Angular Dart)
+Back [Home] see also [Angular Dart]
 
 #### Overview 
+AngularJs is a modern html5 ready client (javascript) web framework for MVC and MVVC web development.
+
 * Official Angular Js api notes http://docs.angularjs.org/
 * [AngularJs from a JQuery Background) originally from Stackoverflow
 
 #### Notes =
-AngularJs is a modern html5 ready client (javascript) web framework for MVC and MVVC web development.
 
-Angualrjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates. 
+Angualarjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates. 
 
 #### Angular and Mvc 
 The pretty standard MVC pattern applied to AngularJs looks like:
@@ -28,7 +29,7 @@ The pretty standard MVC pattern applied to AngularJs looks like:
 ```
 
 
-The data is retrived from the server typically in ajax calls. People familiar with jQuery use {{{$.ajax}}} method, **but** Angular wraps this in {{{$http}}}
+The data is retrieved from the server typically in ajax calls. People familiar with jQuery use {{{$.ajax}}} method, **but** Angular wraps this in {{{$http}}}
 
 **View:** The view in angular is your HTML and/or rendered output. Using an MVC framework, you'll pull down Model data which updates your View and displays the relevant data in your HTML. This can include Angular's own templates used in custom directives (more on these later)
 
@@ -37,7 +38,7 @@ The data is retrived from the server typically in ajax calls. People familiar wi
 
 #### Overview 
 
-Simple AngularJs pages provide **Dynamic Binding** with Javacript data, meaning html elements with braces **{{value}}** will be subsituted. 
+Simple AngularJs pages provide **Dynamic Binding** with Javacript data, meaning html elements with braces **{{value}}** will be substituted. 
 
 Getting Started with [Dynamic Binding)
 
