@@ -17,11 +17,7 @@ Back [[Home]]
 * [[loopback.io]]
 
 
-=== Node Build Tools ===
+## Node Build Tools 
 * [[bower]], [[grunt]]
 
-==== Single Page Frameworks ====
-* [ScaleApp ]( http://www.scaleapp.org/))
 
-## Node Notes
-* [[Node for the Java Developer]]
