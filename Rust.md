@@ -495,5 +495,6 @@ use std::prelude::*;
 * [Rust Language Refernece](http://doc.rust-lang.org/reference.html)
 * [Rust Playpen](https://play.rust-lang.org)
 * [Rust Tutorial with Java Versions]](https://aml3.github.io/RustTutorial/html/01.html)
-* [[Rust for Rubyists]](http://www.rustforrubyists.com/book/chapter-11.html)
-* [[Rust Stdx Experiemental]](https://github.com/HubSpot/Singularity) the most promising std extensions 
+* [Rust for Rubyists](http://www.rustforrubyists.com/book/chapter-11.html)
+* [Rust Stdx Experiemental](https://github.com/HubSpot/Singularity) the most promising std extensions 
+* [Rust by Example](https://github.com/rust-lang/rust-by-example)
