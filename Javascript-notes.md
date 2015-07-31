@@ -9,3 +9,4 @@ Back to [[Home]]
 
 ## Misc
 * [Javascript the Good Parts](http://shop.oreilly.com/product/9780596517748.do)
+* [Ecma6 in Intelij](http://blog.jetbrains.com/webstorm/2015/05/ecmascript-6-in-webstorm-transpiling/)
