@@ -6,7 +6,7 @@ AngularJs is a modern html5 ready client (javascript) web framework for MVC and 
 * Official Angular Js api notes http://docs.angularjs.org/
 * [AngularJs from a JQuery Background) originally from Stackoverflow
 
-#### Notes =
+#### Notes 
 
 Angualarjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates. 
 
@@ -99,6 +99,9 @@ $http.get('http://host.com/first')
    });
 }}}
 ```
+
+## Angular Modules 
+Angular has it’s own module system and dependency resolution system largly replacing ```requirejs```
 
 
 #### Extensions 
