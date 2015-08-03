@@ -16,3 +16,4 @@ These would help you if you were starting fresh, but if you already are in a sit
 
 ## Links and Reference 
 * [Robe](https://github.com/hiddentao/robe) meteor like watcher for node 
+* [Ops Watcher](https://github.com/krickert/JavaMongoDBOpLogReader) java version 
