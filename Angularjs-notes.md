@@ -101,7 +101,7 @@ $http.get('http://host.com/first')
 ```
 
 ## Angular Events 
-
+![](https://raw.githubusercontent.com/newgeekorder/TechWiki/master/img/scope1.jpg)
 
 
 ## Angular Modules 
