@@ -100,6 +100,10 @@ $http.get('http://host.com/first')
 }}}
 ```
 
+## Angular Events 
+
+
+
 ## Angular Modules 
 Angular has it’s own module system and dependency resolution system largly replacing ```requirejs```
 
