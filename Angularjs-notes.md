@@ -126,6 +126,7 @@ This will provide: **Accordian**,  **Alerts**, **Buttons**, **Carousel**, **Coll
  
 
 #### Misc 
+* [Angular Examples on Fiddler](https://github.com/angular/angular.js/wiki/JsFiddle-Examples)
 * Nice intro to [Angular Routing and Views](http://scotch.io/tutorials/javascript/single-page-apps-with-angularjs-routing-and-templating) 
 * [Demonstration Form Builder](http://selmanh.github.io/angularjs-form-builder/#/)
 * [Drag and Drop Form Builder](http://kelp404.github.io/angular-form-builder/)
