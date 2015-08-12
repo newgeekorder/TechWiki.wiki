@@ -31,6 +31,16 @@ Applications that use ```spring-boot-devtools``` will automatically restart when
 - New HealthEndpoints for Elasticsearch, Email and JMS.
 - Maven start and stop goals to help with integration testing.
 
+## Run 
+
+## Jetty 
+```
+<dependency>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-starter-jetty</artifactId>
+</dependency>
+```
+
 ## Links and Reference 
 * [Spring Boot Docs](http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/index.html)
 * [Spring Boot Samples](https://github.com/spring-projects/spring-boot/tree/master/spring-boot-samples)
