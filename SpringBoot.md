@@ -32,7 +32,22 @@ Applications that use ```spring-boot-devtools``` will automatically restart when
 - Maven start and stop goals to help with integration testing.
 
 ## Run 
-
+To allow the the spring-root application to be run from mvn via 
+```
+mvn spring-boot:run 
+```
+Add the spring boot run plugin 
+```
+<!--  spring boot run  -->
+<plugin>
+    <groupId>org.springframework.boot</groupId>
+    <artifactId>spring-boot-maven-plugin</artifactId>
+    <version>1.2.5.RELEASE</version>
+    <configuration>
+	<addResources>false</addResources>
+    </configuration>
+</plugin>
+```
 ## Jetty 
 ```
 <dependency>
