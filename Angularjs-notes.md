@@ -93,8 +93,45 @@ The directives are used in plain html and in templates to create content
 
 **Services** are wrappers for functionality in AngularJS. We will implement a resource-service
 
-#### Starting a Bare Essential Angular Project 
-* This example creates a [Bare Essential AngularJs Project)
+## Scopes and the Angular Controller 
+
+ Scope is nothing but an object that Glues the View with Controller. They hold the Model data that we need to pass to view. Scope uses Angular’s two-way data binding to bind model data to view.
+
+Imaging $scope as an object that links Controller to the View. It is controllers responsibility to initialize the data that the view needs to display. This is done by making changes to $scope.
+
+Let us see a small Hello World application to understand $scope.
+```html
+<!DOCTYPE html>
+<html ng-app>
+<head>
+<title>Hello World, AngularJS - ViralPatel.net</title>
+<script type="text/javascript"
+    src="http://ajax.googleapis.com/ajax/libs/angularjs/1.0.7/angular.min.js"></script>
+</head>
+<body>
+<div ng-controller="ContactController">
+     Email:<input type="text" ng-model="newcontact"/>
+    <button ng-click="add()">Add</button>
+    <h2>Contacts</h2>
+ 
+    <ul>
+        <li ng-repeat="contact in contacts"> {{ contact }} </li>
+    </ul>
+ 
+</div>
+<script type="text/javascript">
+    function ContactController($scope) {
+        $scope.contacts = ["hi@email.com", "hello@email.com"];
+ 
+        $scope.add = function() {
+        $scope.contacts.push($scope.newcontact);
+        $scope.newcontact = "";
+        }
+    }
+</script>
+</body>
+</html>
+```
 
 ## Angular Routes
 If we are not using a single page application, Angular Routes can be used to route to the appropriate template
