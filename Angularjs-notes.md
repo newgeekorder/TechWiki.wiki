@@ -1,4 +1,4 @@
-Back [Home] see also [Angular Dart]
+
 
 #### Overview 
 AngularJs is a modern html5 ready client (javascript) web framework for MVC and MVVC web development.
@@ -9,6 +9,31 @@ AngularJs is a modern html5 ready client (javascript) web framework for MVC and 
 #### Notes 
 
 Angualarjs typically work with single page applications starting with a single **Index.html** includes all scripts and styles we're using, just as a regular .html-file would. It will also initialize our AngularJS-app and acts as a container for other templates. 
+
+## Angular Basics 
+Hello world basic html page that 
+* starts an anguular app 
+* does client side bindings 
+
+```
+<!DOCTYPE html>
+<html ng-app>
+<head>
+    <title>Hello World, AngularJS - ViralPatel.net</title>
+    <script type="text/javascript"
+        src="//ajax.googleapis.com/ajax/libs/angularjs/1.0.7/angular.min.js"></script>
+ 
+</head>
+<body>
+     
+    Write some text in textbox:
+    <input type="text" ng-model="sometext" />
+ 
+    <h1>Hello {{ sometext }}</h1>
+     
+</body>
+</html>
+```
 
 #### Angular and Mvc 
 The pretty standard MVC pattern applied to AngularJs looks like:
