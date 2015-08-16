@@ -37,6 +37,8 @@ Hello world basic html page that
 </html>
 ```
 
+The html elements have [angular filters](https://docs.angularjs.org/api/ng/filter) applied with functions like ```lowercase``` number and date formatting etc. 
+
 #### Angular and Mvc 
 The pretty standard MVC pattern applied to AngularJs looks like:
 
