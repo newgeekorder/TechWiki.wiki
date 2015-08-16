@@ -39,6 +39,14 @@ Hello world basic html page that
 
 The html elements have [angular filters](https://docs.angularjs.org/api/ng/filter) applied with functions like ```lowercase``` number and date formatting etc. 
 
+### Directives 
+Using angular directives we can control on our single page app what we ```ng-show``` or ```ng-hide```
+There are a range of angular [directives](https://docs.angularjs.org/api/ng/directive) including:
+
+*Action Directives*
+* ngSubmit - Enables binding angular expressions to onsubmit events.
+* ngKeypress - Specify custom behavior on keypress event.
+
 #### Angular and Mvc 
 The pretty standard MVC pattern applied to AngularJs looks like:
 
