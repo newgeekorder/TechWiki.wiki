@@ -30,7 +30,9 @@ Hello world basic html page that
     <input type="text" ng-model="sometext" />
  
     <h1>Hello {{ sometext }}</h1>
-     
+    <h4>Uppercase: {{ sometext | uppercase }}</h4>
+    <h4>Lowercase: {{ sometext | lowercase }}</h4>
+  
 </body>
 </html>
 ```
