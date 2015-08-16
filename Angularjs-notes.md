@@ -15,7 +15,7 @@ Hello world basic html page that
 * starts an angular app ```ng-app```
 * does client side bindings ```ng-model```
 
-```
+```html
 <!DOCTYPE html>
 <html ng-app>
 <head>
