@@ -12,8 +12,8 @@ Angualarjs typically work with single page applications starting with a single *
 
 ## Angular Basics 
 Hello world basic html page that 
-* starts an anguular app 
-* does client side bindings 
+* starts an angular app ```ng-app```
+* does client side bindings ```ng-model```
 
 ```
 <!DOCTYPE html>
