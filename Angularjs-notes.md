@@ -46,6 +46,9 @@ There are a range of angular [directives](https://docs.angularjs.org/api/ng/dire
 *Action Directives*
 * ngSubmit - Enables binding angular expressions to onsubmit events.
 * ngKeypress - Specify custom behavior on keypress event.
+*Data Directives * 
+* ```<li ng-repeat="contact in contacts">{{ contact }}</li>```
+
 
 #### Angular and Mvc 
 The pretty standard MVC pattern applied to AngularJs looks like:
