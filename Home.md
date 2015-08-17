@@ -51,6 +51,7 @@ Welcome to the TechWiki wiki!
 
 ## Apis
 * [[Google Api's]] and means of integration 
+* [[Rest Documentation]]
 
 ## Hosting 
 * [[linode.com | http://linode.com]] linux hosting 
