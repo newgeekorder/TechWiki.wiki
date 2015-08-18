@@ -23,8 +23,8 @@ Welcome to the TechWiki wiki!
 * [[Events]] and event sourcing 
 
 ### Java Web Frameworks 
-- [[Zk Notes]] 
-- [[SpringBoot]]
+* [[Zk Notes]] 
+* [[SpringBoot]]
 
 * [[Responsive Layout]] Bootstrap etc. 
 * Web Development [[Tools]]
