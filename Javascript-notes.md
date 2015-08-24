@@ -15,13 +15,13 @@ Existing api's are convered by means of **Promisification** which means converti
 
 The usual way to use promises in node is to promisifyAll some API and start exclusively calling promise returning versions of the APIs methods. E.g.
 
-```
+```javascript
 var fs = require("fs");
 Promise.promisifyAll(fs);
 ```
 Now you can use fs as if it was designed to use bluebird promises from the beginning
 
-```
+```javascript
 fs.readFileAsync("file.js", "utf8").then(...)
 ```
 
