@@ -25,6 +25,21 @@ Now you can use fs as if it was designed to use bluebird promises from the begin
 fs.readFileAsync("file.js", "utf8").then(...)
 ```
 
+* Similar to gpars [asyncjs](https://github.com/caolan/async) or Async provides around 20 functions that include the usual 'functional' suspects (map, reduce, filter, each…) as well as some common patterns for asynchronous control flow (parallel, series, waterfall…). All these functions assume you follow the Node.js convention of providing a single callback as the last argument of your async function.
+
+```javascript
+async.parallel([
+    function(){ ... },
+    function(){ ... }
+], callback);
+
+async.series([
+    function(){ ... },
+    function(){ ... }
+]);
+```
+
+
 ## Misc
 * [Javascript the Good Parts](http://shop.oreilly.com/product/9780596517748.do)
 * [Ecma6 in Intelij](http://blog.jetbrains.com/webstorm/2015/05/ecmascript-6-in-webstorm-transpiling/)
