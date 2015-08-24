@@ -5,6 +5,9 @@ Back to [[Home]]
 
 * JSON Activity Streams
 
+## Libraries
+
+* [Bluebird promises](https://github.com/petkaantonov/bluebird) is a full featured promise library 
 
 
 ## Misc
