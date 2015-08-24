@@ -50,8 +50,8 @@ Welcome to the TechWiki wiki!
 
 
 ## Apis
-* [[Google Api's]] and means of integration 
-* [[Rest Documentation]]
+* [Rest Documentation]
+* [Mule Anypoint Api Platform](https://developer.mulesoft.com/docs/display/current/Viewing+API+Analytics)
 
 ## Hosting 
 * [[linode.com | http://linode.com]] linux hosting 
