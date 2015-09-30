@@ -11,6 +11,8 @@ Welcome to the TechWiki wiki!
    * [[Rust Web]] - frameworks, templating etc. 
    * [[Rust finance]]
    * [[Rust binding]]
+* [[GO]]
+
 
 ## Javascript  
 * [[Javascript Notes]]
