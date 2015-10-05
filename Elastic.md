@@ -27,6 +27,8 @@ set.default.ES_HEAP_SIZE=1024
 
 
 ## Plugins 
-* Elastic Search [head](http://mobz.github.io/elasticsearch-head/) .. is a good tool to help view indexes and build tables 
+* Elastic Search [head](http://mobz.github.io/elasticsearch-head/) .. is a good tool to help view indexes and build queries 
 
 ![](http://mobz.github.io/elasticsearch-head/screenshots/clusterOverview.png)
+
+A list of other official plugins are [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-plugins.html)
