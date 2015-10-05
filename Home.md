@@ -50,6 +50,7 @@ Welcome to the TechWiki wiki!
 * [[MongoDb]]
 * data cleansing with [OpenRefine](https://github.com/OpenRefine/OpenRefine)
 * Build api's on top of Mongo with [RestHeart](https://github.com/softinstigate/restheart) in Java 
+* [[Elastic]] search 
 
 
 ## Apis
