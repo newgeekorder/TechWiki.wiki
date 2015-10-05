@@ -1,0 +1,32 @@
+## Installing Elastic Search
+In your install directory
+```
+curl -L -O -k  https://download.elasticsearch.org/elasticsearch/elasticsearch/elasticsearch-0.90.2.tar.gz
+tar -xvf elasticsearch-0.90.2.tar.gz
+ln -s  elasticsearch-0.90.2 elasticsearch
+```
+
+Optional install the elastic search servies wrapper 
+```
+curl -L -k http://github.com/elasticsearch/elasticsearch-servicewrapper/tarball/master | tar -xz
+mv *servicewrapper*/service elasticsearch/bin/
+elasticsearch/bin/service/elasticsearch install
+ln -s `readlink -f elasticsearch/bin/service/elasticsearch` /usr/local/bin/rcelasticsearch
+rcelasticsearch start
+```
+
+## Configuraiton
+Create a Unique name for the node:
+```
+/elasticsearch/config/elasticsearch.yml and on line 32 edit
+cluster.name: PUT-SOMETHING-UNIQUE-HERE
+```
+
+Ideally increase the heap size /elasticsearch/bin/service/elasticsearch.conf
+set.default.ES_HEAP_SIZE=1024
+
+
+## Plugins 
+* Elastic Search [head](http://mobz.github.io/elasticsearch-head/) .. is a good tool to help view indexes and build tables 
+
+![](http://mobz.github.io/elasticsearch-head/screenshots/clusterOverview.png)
