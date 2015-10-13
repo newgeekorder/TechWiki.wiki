@@ -28,12 +28,11 @@ Welcome to the TechWiki wiki!
 ### Java Web Frameworks 
 * [[Zk Notes]] 
 * [[SpringBoot]]
+* [[Responsive Layout]] Bootstrap etc. 
+* Web Development [[Tools]]
 
 ### Mule 
 * [[Mule Performance Configuration]]
-
-* [[Responsive Layout]] Bootstrap etc. 
-* Web Development [[Tools]]
 
 ## Social Media =
 * [[Social Media Mgt]]
