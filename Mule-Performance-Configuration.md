@@ -23,26 +23,25 @@ The configuration object mule uses is org.mule.config.MuleConfiguration defines 
 |messageReceiverThreadingProfile	|Defines the Threading profile used by Connecotr message receivers when receiving messages. It is also possible to set a threading profile for a message receiver on the connector|
 |messageDispatcherThreadingProfile|	Defines the Threading profile used by Connecotr message dispatchers when the connector dispatches an event. It is also possible to set a threading profile for a message dispatcher on the connector|
 
-Pooling Profiles
-A pooling profile is used to configure the pooling behaviour of UMO components. each descriptor can set it's own pooling profile or a default one can be set on the mule-configuration. The org.mule.config.PoolingProfile contains all the necessary values to create a pool of UMOComponent proxies.
+## Pooling Profiles
+A pooling profile is used to configure the pooling behavior of UMO components. each descriptor can set it's own pooling profile or a default one can be set on the mule-configuration. The org.mule.config.PoolingProfile contains all the necessary values to create a pool of UMOComponent proxies.
 
-Property Name	Description	Default
-maxActive	Controls the maximum number of Mule UMOs that can be borrowed from a Session at one time. When non-positive, there is no limit to the number of components that may be active at one time. When maxActive is exceeded, the pool is said to be exhausted.	5
-maxIdle	Controls the maximum number of Mule UMOs that can sit idle in the pool at any time. When non-positive, there is no limit to the number of Mule UMOs that may be idle at one time.	5
-initialisationPolicy	Determines how components in a pool should be initialised. the possible values are - 
+| Property Name	| Description	| Default | 
+|---|---|---| 
+| maxActive	| Controls the maximum number of Mule UMOs that can be borrowed from a Session at one time. When non-positive, there is no limit to the number of components that may be active at one time. When maxActive is exceeded, the pool is said to be exhausted.| 	5| 
+| maxIdle| Controls the maximum number of Mule UMOs that can sit idle in the pool at any time. When non-positive, there is no limit to the number of Mule UMOs that may be idle at one time.	| 5| 
+| initialisationPolicy| 	Determines how components in a pool should be initialised. the possible values are - 
 * POOL_INIT_NO_COMPONENT (0) : Will not load any components in the pool on startup 
 * POOL_INIT_ONE_COMPONENT (1) : Will load only the first component in the pool on startup 
-* POOL_INIT_ALL_COMPONENTS (2) : Will load all components in the pool on startup	POOL_INIT_ONE _COMPONENT
-exhaustedAction	Specifies the behaviour of the Mule UMO pool when the pool is exhausted: 
+* POOL_INIT_ALL_COMPONENTS (2) : Will load all components in the pool on startup	POOL_INIT_ONE _COMPONENT | 
+| exhaustedAction	| Specifies the behaviour of the Mule UMO pool when the pool is exhausted: \\
 * WHEN_EXHAUSTED_FAIL (0) : will throw a NoSuchElementException 
 * WHEN_EXHAUSTED_BLOCK (1) : will block (invoke Object.wait(long) until a new or idle object is available. 
-* WHEN_EXHAUSTED_GROW (2) : will create a new Mule and return it(essentially making maxActive meaningless.) 
+* WHEN_EXHAUSTED_GROW (2) : will create a new Mule and return it(essentially making maxActive meaningless.) \\ If a positive maxWait value is supplied, it will block for at most that many milliseconds, after which a NoSuchElementException will be thrown. If maxThraedWait is non-positive, it will block indefinitely.	 | WHEN_EXHAUSTED _GROW | 
+| maxWait	| Specifies the number of milliseconds to wait for a pooled component to become available when the pool is exhausted and the exhaustedAction is set to WHEN_EXHAUSTED_BLOCK.| 	4000| 
+factory	A fully qualified classname of the pool factory to use with this pool profile. Implementations must implement org.mule.util.ObjectFactory	 | |  
 
-If a positive maxWait value is supplied, it will block for at most that many milliseconds, after which a NoSuchElementException will be thrown. If maxThraedWait is non-positive, it will block indefinitely.	WHEN_EXHAUSTED _GROW
-maxWait	Specifies the number of milliseconds to wait for a pooled component to become available when the pool is exhausted and the exhaustedAction is set to WHEN_EXHAUSTED_BLOCK.	4000
-factory	A fully qualified classname of the pool factory to use with this pool profile. Implementations must implement org.mule.util.ObjectFactory	 
-
-Threading Profiles
+## Threading Profiles
 Threading Profiles are used to control how thread pools behave in Mule. Thread pools in Mule use the JDK 1.4-compatible util.concurrent backport library so all the variables defined on org.mule.config.ThreadingProfile are synonymous with ThreadPoolExecutor.
 
 Property Name	Description	Default
