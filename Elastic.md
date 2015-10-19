@@ -35,4 +35,4 @@ A list of other official plugins are [here](https://www.elastic.co/guide/en/elas
 
 ## ES Security 
 * official is [shield](https://www.elastic.co/products/shield)
-* [[hawk]](https://github.com/hueniverse/hawk) 
+* [hawk](https://github.com/hueniverse/hawk) 
