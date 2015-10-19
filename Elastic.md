@@ -32,3 +32,7 @@ set.default.ES_HEAP_SIZE=1024
 ![](http://mobz.github.io/elasticsearch-head/screenshots/clusterOverview.png)
 
 A list of other official plugins are [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-plugins.html)
+
+## ES Security 
+* official is [shield](https://www.elastic.co/products/shield)
+* [[hawk]](https://github.com/hueniverse/hawk) 
