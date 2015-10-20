@@ -11,6 +11,7 @@ func main() {
  fmt.Println("Hello World")
 }
 ```
+Note: convention with capital "P" on Println 
 
 to compile and run 
 ```go
