@@ -56,9 +56,10 @@ Variables are defined with name type e.g
 ```
 
 Available types:
+
 | value | value | 
-|<----- |<------| 
-| boolean     true or false| 
+|:----- |:------| 
+| boolean  |   true or false| 
 | Numeric types | | 
 | uint8  |      the set of all unsigned  8-bit integers (0 to 255) | 
 uint16      the set of all unsigned 16-bit integers (0 to 65535)
