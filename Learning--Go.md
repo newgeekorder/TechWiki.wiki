@@ -49,12 +49,20 @@ func main() {
 }
 ```
 
-## Variables 
+## Variables And Declarations 
 Variables are defined with name type e.g 
 ```go
  var x string = "Hello World"
 ```
 
+Declarations are introduced by a keyword (var,
+const, type, func) and are reversed compared to C, Java:
+```
+var i int
+const PI = 22./7.
+type Point struct { x, y int }
+func sum(a, b int) int { return a + b }
+```
 Available types:
 
 | value | value | 
