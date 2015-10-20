@@ -17,7 +17,7 @@ to compile and run
 go run hello.go 
 ```
 to build a binary 
-```
+```go
 go build hello.go
 ```
 
