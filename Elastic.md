@@ -36,3 +36,6 @@ A list of other official plugins are [here](https://www.elastic.co/guide/en/elas
 ## ES Security 
 * official is [shield](https://www.elastic.co/products/shield)
 * [hawk](https://github.com/hueniverse/hawk) 
+
+## Cat Api - for backup and restores 
+* https://github.com/Asquera/elasticsearch-introduction/blob/gh-pages/elasticsearch-1.0.md
