@@ -51,6 +51,23 @@ Managing multi-line strings like an xml file
          }
 ```
 
+Note filters can be conditional 
+
+```json
+filter {
+  if ([message] =~ /<ROOT/) {
+    grok {
+      match => [ "message", 
+        'number="(?<number>\d+)" number2="(?<number1>\d+)"'
+      ] 
+    }
+  } else if ([message] =~ /<EVENT /) {
+    grok { 
+      match => [ "message", 'name="(?<name>[^"]+)"']
+    }
+  }
+```
+
 ## Links and References 
 * testing grok http://grokconstructor.appspot.com/do/match
 * https://www.elastic.co/guide/en/logstash/current/plugins-filters-grok.html
