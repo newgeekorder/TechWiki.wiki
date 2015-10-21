@@ -50,3 +50,7 @@ Managing multi-line strings like an xml file
          pattern => "(?<MessageType>(?<=MessageType>)(.*?)(?=</MessageType>))"
          }
 ```
+
+## Links and References 
+* testing grok http://grokconstructor.appspot.com/do/match
+* https://www.elastic.co/guide/en/logstash/current/plugins-filters-grok.html
