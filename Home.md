@@ -53,7 +53,7 @@ Welcome to the TechWiki wiki!
 * data cleansing with [OpenRefine](https://github.com/OpenRefine/OpenRefine)
 * Build api's on top of Mongo with [RestHeart](https://github.com/softinstigate/restheart) in Java 
 * [[Elastic]] search 
-** [[Logstash]] configuration 
+ * [[Logstash]] configuration 
 * [[S3]]
 
 ## Apis
