@@ -71,3 +71,45 @@ filter {
 ## Links and References 
 * testing grok http://grokconstructor.appspot.com/do/match
 * https://www.elastic.co/guide/en/logstash/current/plugins-filters-grok.html
+
+## Examples 
+
+```
+input {
+  file {
+    path => "/home/richard/apps/logstash-2.0.0-beta3/testXml.log"
+    start_position => "beginning"
+     codec => multiline {
+       pattern => "^<PhysicalAssetMessage(.*)>"
+       negate => true
+       what => previous
+     }
+  }
+}
+
+filter {
+#  mutate {
+#    strip => "message"
+#  }
+
+  xml {
+    source => message
+    target => physicalasset
+
+    # remove ns schema from PhysicalAssetMessage
+    remove_namespaces => false
+
+    # remove any redundant fields left
+    #remove_field => [ "@version", "@timestamp", "tags", "host", "path", "type", "message" ]
+  }
+}
+
+output{
+  stdout{
+
+  }
+    elasticsearch {
+      index => "physicalasset"
+    }
+}
+```
