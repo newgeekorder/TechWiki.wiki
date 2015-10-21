@@ -24,6 +24,7 @@ Welcome to the TechWiki wiki!
 * [[Javascript Testing]] zombie.js, mocha
 * [[Javascript Libraries]] including grunt
 * [[Events]] and event sourcing 
+* [[Charts]] 
 
 ### Java Web Frameworks 
 * [[Zk Notes]] 
