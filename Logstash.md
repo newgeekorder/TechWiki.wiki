@@ -53,7 +53,7 @@ Managing multi-line strings like an xml file
 
 Note filters can be conditional 
 
-```json
+```
 filter {
   if ([message] =~ /<ROOT/) {
     grok {
