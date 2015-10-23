@@ -118,8 +118,9 @@ output{
 
 ## Alternatives 
 Elastic seem to have two alternative shippers in the works 
-* [filebeat](https://github.com/elastic/filebeat)
-* [packetbeat](https://github.com/elastic/packetbeat)
+* [filebeat](https://github.com/elastic/filebeat) - file logging
+* [packetbeat](https://github.com/elastic/packetbeat) - network packet logging/analyzer
+* [topbeat](https://www.elastic.co/guide/en/beats/topbeat/current/_overview.html)  - process cpu statistic shipper 
 
 ### Filebeat 
 * [gettting started](https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-getting-started.html) guide 
