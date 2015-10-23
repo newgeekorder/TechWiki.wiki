@@ -60,7 +60,7 @@ Welcome to the TechWiki wiki!
 ## Apis
 * [Rest Documentation]
 * [Mule Anypoint Api Platform](https://developer.mulesoft.com/docs/display/current/Viewing+API+Analytics)
-* [Tyk] open source go api gateway
+* [[Tyk]] open source go api gateway
 
 ## Hosting 
 * [[linode.com | http://linode.com]] linux hosting 
