@@ -113,3 +113,11 @@ output{
     }
 }
 ```
+
+## Alternatives 
+Elastic seem to have two alternative shippers in the works 
+* [filebeat](https://github.com/elastic/filebeat)
+* [packetbeat](https://github.com/elastic/packetbeat)
+
+### Filebeat 
+* [gettting started](https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-getting-started.html) guide 
