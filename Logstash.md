@@ -123,3 +123,12 @@ Elastic seem to have two alternative shippers in the works
 
 ### Filebeat 
 * [gettting started](https://www.elastic.co/guide/en/beats/filebeat/current/filebeat-getting-started.html) guide 
+
+File beat is a go binary that can be downloaded as per the getting started curl or ```go get github.com/elastic/filebeat```
+
+Filebeat command line is used to start, stop, provide a config file 
+*Note:* filebeat will by default grab it's config file from elastic search
+
+```console
+sudo /etc/init.d/filebeat start
+```
