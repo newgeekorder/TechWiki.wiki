@@ -113,6 +113,8 @@ output{
     }
 }
 ```
+## Links and Reference 
+* cood from a [Logstash cookbook](https://github.com/jamtur01/logstashbook-code)
 
 ## Alternatives 
 Elastic seem to have two alternative shippers in the works 
