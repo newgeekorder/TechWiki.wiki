@@ -22,9 +22,9 @@ Back to [[Home]]
 
 
 ## Libraries 
-* [[https://code.google.com/p/goauth2/source/browse/oauth/example/oauthreq.go | Oauth2]]
-* [[https://github.com/bitly/nsq | NSQ]] is a realtime distributed messaging platform designed to operate at scale, handling billions of messages per day. 
-* [[https://github.com/dinedal/textql | textql]] write structured queries against csv(tsv) text
+* (Oauth2)[https://code.google.com/p/goauth2/source/browse/oauth/example/oauthreq.go)
+* [NSQ](https://github.com/bitly/nsq) is a realtime distributed messaging platform designed to operate at scale, handling billions of messages per day. 
+* [textql](https://github.com/dinedal/textql) write structured queries against csv(tsv) text
 * [Gogs](https://github.com/gogits/gogs) painless way to set up a self-hosted Git service. With Go, this can be done in independent binary distribution across ALL platforms
 
 ## Editors and Apps  
