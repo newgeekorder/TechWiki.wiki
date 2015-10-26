@@ -18,7 +18,7 @@ Back to [[Home]]
 * [tigertonic](https://github.com/rcrowley/go-tigertonic) inspired by DropWizard
 
 ## Integration Framework  
-* [[https://github.com/hashicorp/serf | Serf]] haicorp's tools for datacenter 
+* [Serf](https://github.com/hashicorp/serf) haicorp's tools for datacenter 
 
 
 ## Libraries 
