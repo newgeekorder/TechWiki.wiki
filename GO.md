@@ -10,12 +10,12 @@ Back to [[Home]]
 
 
 ## Web Frameworks 
-* [[https://github.com/astaxie/beego | beego]] 
-* [[https://github.com/ungerik/go-start | go start]]
-* [[http://dukex.svbtle.com/tip-golang-with-emberjs-json-response | Golang with Emberjs]]
+* [beego](https://github.com/astaxie/beego)
+* [go start](https://github.com/ungerik/go-start)
+* [Golang with Emberjs](http://dukex.svbtle.com/tip-golang-with-emberjs-json-response)
 
 ## Rest Frameworks  
-* [[https://github.com/rcrowley/go-tigertonic | tigertonic]] inspired by DropWizard
+* [tigertonic](https://github.com/rcrowley/go-tigertonic) inspired by DropWizard
 
 ## Integration Framework  
 * [[https://github.com/hashicorp/serf | Serf]] haicorp's tools for datacenter 
