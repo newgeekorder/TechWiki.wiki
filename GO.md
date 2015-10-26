@@ -5,8 +5,8 @@ Back to [[Home]]
 * List of interesting Go projects [[https://code.google.com/p/go-wiki/wiki/Projects]]
 * [Awesome Go](https://github.com/avelino/awesome-go)
 
-* My Go Cookbook based on the [[http://pleac.sourceforge.net/pleac_groovy/ | Groovy Cookbook]]
-* [[https://github.com/basti1302/go-lang-cheat-sheet | Go Cheet Sheet]]
+* My Go Cookbook based on the [Groovy Cookbook](http://pleac.sourceforge.net/pleac_groovy/)
+* (Go Cheet Sheet)[https://github.com/basti1302/go-lang-cheat-sheet)
 
 
 ## Web Frameworks 
