@@ -42,3 +42,7 @@ A list of other official plugins are [here](https://www.elastic.co/guide/en/elas
 
 ## Groovy and Transform 
 * Elastic search can tranform/fix incoming data with the [Transform]( http://www.gridshore.nl/2014/07/26/transform-the-input-before-indexing-in-elasticsearch/) and groovy 
+
+
+## Links and Reference 
+* [Elastic Sql interface](https://github.com/NLPchina/elasticsearch-sql)
