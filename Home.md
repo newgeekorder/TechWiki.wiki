@@ -39,7 +39,7 @@ Welcome to the TechWiki wiki!
 * [Amazon Api importer](https://github.com/awslabs/aws-apigateway-importer) part of the [amazon gateway](http://aws.amazon.com/api-gateway/)
 * [[Raml]]
 
-## Social Media =
+## Social Media 
 * [[Social Media Mgt]]
 
 ## DevOps 
