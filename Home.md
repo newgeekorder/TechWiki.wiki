@@ -36,7 +36,7 @@ Welcome to the TechWiki wiki!
 * [[Mule Performance Configuration]]
 
 ### Api
-* [Amazon Api importer](https://github.com/awslabs/aws-apigateway-importer) 
+* [Amazon Api importer](https://github.com/awslabs/aws-apigateway-importer) part of the [amazon gateway](http://aws.amazon.com/api-gateway/)
 * [[Raml]]
 
 ## Social Media =
