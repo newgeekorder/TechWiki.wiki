@@ -1,6 +1,9 @@
 ## Node version management 
 * the *n* command https://github.com/tj/n can manage versions of node. 
 
+## Node Api 
+* https://nodejs.org/api/ documentation including **file**, **console**, **http**, **os**, **stream** etc.
+
 ## Testing 
 * http://unitjs.com/guide/quickstart.html
 * mocha - simple, flexible, fun javascript test framework for node.js & the browser. (BDD, TDD, QUnit styles via interfaces) http://mochajs.org
