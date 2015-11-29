@@ -33,3 +33,5 @@ gulp.task('browserify', function() {
 ## Learning 
 * [[Node for the Java Developer]]
 
+## Links and Ref
+* Intelij *Note:* endure "File-> settings -> Languages and Settings -> Javascript -> Libraries" and ensure the nodejs libraries are included 
