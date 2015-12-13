@@ -25,6 +25,14 @@ cluster.name: PUT-SOMETHING-UNIQUE-HERE
 Ideally increase the heap size /elasticsearch/bin/service/elasticsearch.conf
 set.default.ES_HEAP_SIZE=1024
 
+# API 
+The api an be broken down by
+* Index API
+* Get API
+* Delete API
+* Update API
+* Multi Get API
+* Bulk API
 
 ## Plugins 
 * Elastic Search [head](http://mobz.github.io/elasticsearch-head/) .. is a good tool to help view indexes and build queries 
