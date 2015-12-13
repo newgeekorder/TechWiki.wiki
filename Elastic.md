@@ -40,6 +40,9 @@ A list of other official plugins are [here](https://www.elastic.co/guide/en/elas
 ## Cat Api - for backup and restores 
 * https://github.com/Asquera/elasticsearch-introduction/blob/gh-pages/elasticsearch-1.0.md
 
+# Scripting 
+Elastic has switched their default [scripting](https://www.elastic.co/guide/en/elasticsearch/reference/current/modules-scripting.html) to Groovy
+
 ## Groovy and Transform 
 * Elastic search can tranform/fix incoming data with the [Transform]( http://www.gridshore.nl/2014/07/26/transform-the-input-before-indexing-in-elasticsearch/) and groovy 
 
