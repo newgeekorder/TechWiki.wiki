@@ -145,3 +145,11 @@ phonebook["John"] = 938477566
 print phonebook["John"]
 del phonebook["John"]
 ```
+an alternative initialization 
+phonebook = {
+"John":938477566
+}
+
+
+
+## Links and Reference 
