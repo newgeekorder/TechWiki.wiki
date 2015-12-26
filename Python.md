@@ -1,5 +1,6 @@
 Back [[Home]]
 
+
 ## Strings 
 ```python
 # This prints out "John is 23 years old."
