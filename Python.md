@@ -69,3 +69,32 @@ else:
 if name in ["richard", "max"]:
     print "name matched again"
 ```
+
+similarly ranges can be used for number looping 
+
+```python 
+name = "richard" # type: string
+
+for char in name:
+    print char
+
+print "##################\n"
+
+for x in range(0, 3):
+    print name[x]
+```
+prints
+```
+r
+i
+c
+h
+a
+r
+d
+##################
+
+r
+i
+c
+```
