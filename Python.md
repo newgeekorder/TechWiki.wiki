@@ -107,3 +107,16 @@ while count < 5:
     print count
     count += 1  
 ```
+
+### Functions 
+
+```python 
+def printName( name ):
+    print "got name %s " % name
+    return True
+
+result = printName(name)
+print "got result %s" % result
+```
+
+**Note: ** the function must be defined in the script before it can be called 
