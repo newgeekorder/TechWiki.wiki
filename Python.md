@@ -70,6 +70,7 @@ if name in ["richard", "max"]:
     print "name matched again"
 ```
 
+### Loops 
 similarly ranges can be used for number looping 
 
 ```python 
@@ -97,4 +98,12 @@ d
 r
 i
 c
+```
+
+While 
+
+```python 
+while count < 5:
+    print count
+    count += 1  
 ```
