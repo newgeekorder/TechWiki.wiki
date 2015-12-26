@@ -33,3 +33,24 @@ print name.len()
 print name.upper()
 print name.lower()
 ```
+
+#### Multi line strings
+
+```python 
+string = """line one
+line two
+line three"""
+print string
+```
+will print out the strings as found including any indentations as found but 
+
+```python 
+string2 = ("this is an "
+          "implicitly joined "
+          "string")
+print string2
+```
+will print 
+```console
+this is an implicitly joined string
+```
