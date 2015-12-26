@@ -55,3 +55,17 @@ will print
 ```console
 this is an implicitly joined string
 ```
+
+## Conditions 
+
+```python 
+name = "richard" 
+
+if name == "richard" or name == "donovan":
+    print "the name matched"
+else:
+    print "the name did not match"
+
+if name in ["richard", "max"]:
+    print "name matched again"
+```
