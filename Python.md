@@ -120,3 +120,18 @@ print "got result %s" % result
 ```
 
 **Note: ** the function must be defined in the script before it can be called 
+
+## Classes
+```python
+class MyClass:
+    variable = "blah"
+
+    def function(self):
+        print "This is a message inside the class."
+
+
+mc = MyClass()
+print mc.variable
+mc.function()
+```
+
