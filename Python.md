@@ -150,6 +150,48 @@ phonebook = {
 "John":938477566
 }
 
+### Json 
+The json library can parse JSON from strings or files. The library parses JSON into a Python dictionary or list. It can also convert Python dictionaries or lists into JSON strings.
 
+Parsing JSON
+Take the following string containing JSON data:
+
+```python 
+json_string = '{"first_name": "Guido", "last_name":"Rossum"}'
+```
+It can be parsed like this:
+```python 
+import json
+parsed_json = json.loads(json_string)
+```
+and can now be used as a normal dictionary:
+```python 
+print(parsed_json['first_name'])
+"Guido"
+```
+You can also convert the following to JSON:
+```python 
+d = {
+    'first_name': 'Guido',
+    'second_name': 'Rossum',
+    'titles': ['BDFL', 'Developer'],
+}
+
+print(json.dumps(d))
+'{"first_name": "Guido", "last_name": "Rossum", "titles": ["BDFL", "Developer"]}'
+```
+
+**simplejson**
+The JSON library was added to Python in version 2.6. If you’re using an earlier version of Python, the simplejson library is available via PyPI.
+
+simplejson mimics the json standard library. It is available so that developers that use older versions of Python can use the latest features available in the json lib.
+
+You can start using simplejson when the json library is not available by importing simplejson under a different name:
+
+```python 
+import simplejson as json
+```
+After importing simplejson as json, the above examples will all work as if you were using the standard json library.
 
 ## Links and Reference 
+* http://www.learnpython.org/en/Dictionaries
