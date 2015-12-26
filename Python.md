@@ -17,7 +17,7 @@ print "A list: %s" % mylist
 
 some more formatting options 
 
-```
+```python
 %s - String (or any object with a string representation, like numbers)
 %d - Integers
 %f - Floating point numbers
