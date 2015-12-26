@@ -135,3 +135,13 @@ print mc.variable
 mc.function()
 ```
 
+## Dictionaries (Python for Maps)
+
+A dictionary is an array with key values 
+
+```python
+phonebook = {}
+phonebook["John"] = 938477566
+print phonebook["John"]
+del phonebook["John"]
+```
