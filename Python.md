@@ -28,10 +28,11 @@ some more formatting options
 python has a number of default string functions 
 
 ```python
-name = "Richard"
-print name.len()
+name = "richard" # type: string
+print "my name is %s" %(name)
 print name.upper()
-print name.lower()
+print "location of %d " % name.index("i")
+print "sub string 3 to 5, %s" % name[3:5]
 ```
 
 #### Multi line strings
