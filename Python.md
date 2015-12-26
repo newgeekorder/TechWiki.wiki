@@ -24,3 +24,12 @@ some more formatting options
 %.<number of digits>f - Floating point numbers with a fixed amount of digits to the right of the dot.
 %x/%X - Integers in hex representation (lowercase/uppercase)
 ```
+#### String default functions 
+python has a number of default string functions 
+
+```python
+name = "Richard"
+print name.len()
+print name.upper()
+print name.lower()
+```
