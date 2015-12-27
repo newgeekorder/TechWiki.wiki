@@ -1,5 +1,10 @@
 Back [[Home]]
 
+See also:
+* [[django]]
+
+# Language 
+
 
 ## Strings 
 ```python
