@@ -4,6 +4,9 @@ See also:
 * [[django]]
 * [[Testing]]
 
+## Installation 
+Virtualenv is a tool that creates isolated Python development environments where you can do all your development work. 
+
 # Language 
 
 
