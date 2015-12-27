@@ -1,4 +1,4 @@
-Back to [Home] or [Python]
+Back to [[Home]] or [[Python]]
 
 creating a site 
 ```python
