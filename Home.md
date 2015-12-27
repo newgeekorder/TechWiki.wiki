@@ -5,7 +5,8 @@ Welcome to the TechWiki wiki!
 
 ## Languages 
 * [[Python]] and python for finance 
-** [Python Api]]
+   * [[Python Web]]
+   * [[Python Api]]
 * [[Rust]] 
    * [[Rust Testing]]
    * [[Rust Json]]
