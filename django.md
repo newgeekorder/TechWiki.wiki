@@ -7,7 +7,9 @@ django-admin startproject mysite
 and the default project can be started with 
 
 ```console
-django-admin startproject mysite
+python manage.py runserver
+or 
+python manage.py runserver 0.0.0.0:8000
 ```
 
 ### Django Structure 
