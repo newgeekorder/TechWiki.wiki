@@ -7,6 +7,7 @@ Welcome to the TechWiki wiki!
 * [[Python]] and python for finance 
    * [[Python Web]]
    * [[Python Api]]
+   * [[Python and DB]]
 * [[Rust]] 
    * [[Rust Testing]]
    * [[Rust Json]]
