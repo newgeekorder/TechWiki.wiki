@@ -5,7 +5,19 @@ See also:
 * [[Testing]]
 
 ## Installation 
-Virtualenv is a tool that creates isolated Python development environments where you can do all your development work. 
+Virtualenv is a tool that creates isolated Python development environments where you can do all your development work. To create a folder that works with different versions of python and pip installs 
+
+```console
+virtualenv virt
+```
+
+where ```virt``` is any folder. Virtualenv will create a folder structure with 
+```console 
+.\bin
+.\include
+.\lib
+.\local
+```
 
 # Language 
 
