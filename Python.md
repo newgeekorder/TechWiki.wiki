@@ -18,6 +18,14 @@ where ```virt``` is any folder. Virtualenv will create a folder structure with
 .\lib
 .\local
 ```
+Switching environment versions e.g. to pypy
+
+```console 
+virtualenv -p /usr/bin/pypy pypy
+Running virtualenv with interpreter /usr/bin/pypy
+New pypy executable in pypy/bin/pypy
+Installing setuptools, pip...done.
+```
 
 # Language 
 
