@@ -8,6 +8,7 @@ Welcome to the TechWiki wiki!
    * [[Python Web]]
    * [[Python Api]]
    * [[Python and DB]]
+   * [[Python libraries]] 
 * [[Rust]] 
    * [[Rust Testing]]
    * [[Rust Json]]
