@@ -4,6 +4,7 @@ See also:
 * [[django]]
 * [[Testing]]
 
+
 ## Installation 
 Virtualenv is a tool that creates isolated Python development environments where you can do all your development work. To create a folder that works with different versions of python and pip installs 
 
@@ -226,6 +227,10 @@ After importing simplejson as json, the above examples will all work as if you w
 ## Web Frameworks 
 * http://weppy.org/
 * https://www.djangoproject.com/
+
+## Touch UI 
+* http://kivy.org/
+
 
 ## Links and Reference 
 * http://www.learnpython.org/en/Dictionaries
