@@ -40,5 +40,12 @@ This example will
 * use templates in the ```templates``` folder 
 
 
+## Plugins 
+* AssetPack: dynamic, object oriented, verified asset blocks for jinja templates.
+* Periodic2: local, and global, tracked periodic tasks that can be run on clustered dashboard server instances.
+* PluginSystem: which allows bootstrapping arbitrary git repositories into the flask application as plugins, which get their own endpoints, web socket connections, and "window" on the main interface. All web socket connects are multiplexed from the client, and between server instances, so if two plugins on the same page are using the same backend data only a single periodic task is spawned and reported to every client. Periodic tasks are only run while someone is "looking" at them via the interface.
+
+
+
 ## Links and Reference 
 * [flask](http://flask.pocoo.org/)
