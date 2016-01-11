@@ -50,6 +50,9 @@ This example will
 ## Static Sites 
 * [Pelican](http://blog.getpelican.com/)
 
+## Blgging 
+* [Simple](https://github.com/orf/simple) a simple blog in Flask
+
 ## Scraping 
 * [Cyborg](http://tomforb.es/scraping-websites-with-cyborg)
 
