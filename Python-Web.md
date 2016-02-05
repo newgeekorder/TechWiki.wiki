@@ -58,3 +58,4 @@ This example will
 
 ## Links and Reference 
 * [flask](http://flask.pocoo.org/)
+* [flask boost](https://pypi.python.org/pypi/Flask-Boost/0.7.0) a LAMP type stack for Flask with DB and reload 
