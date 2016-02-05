@@ -224,6 +224,19 @@ import simplejson as json
 ```
 After importing simplejson as json, the above examples will all work as if you were using the standard json library.
 
+### uJson 
+UltraJSON is an ultra fast JSON encoder and decoder written in pure C with bindings for Python 2.5+ and 3.
+https://pypi.python.org/pypi/ujson
+
+```python
+import ujson
+ujson.dumps([{"key": "value"}, 81, True])
+'[{"key":"value"},81,true]'
+
+ujson.loads("""[{"key": "value"}, 81, true]""")
+[{u'key': u'value'}, 81, True]
+```
+
 ## Web Frameworks 
 * http://weppy.org/
 * https://www.djangoproject.com/
