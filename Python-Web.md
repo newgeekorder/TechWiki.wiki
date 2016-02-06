@@ -54,6 +54,7 @@ Flask can be deployed to wsgi web servers like:
 * http://www.tornadoweb.org/
 * https://twistedmatrix.com/trac/wiki/TwistedWeb
 
+and can be deployed inside [[Docker]]
 
 ## Static Sites 
 * [Pelican](http://blog.getpelican.com/)
