@@ -67,6 +67,8 @@ Welcome to the TechWiki wiki!
 * [[Elastic]] search 
  * [[Logstash]] configuration 
 * [[S3]]
+BI Tools 
+* http://openbouquet.io/
 
 ## Apis
 * [Rest Documentation]
