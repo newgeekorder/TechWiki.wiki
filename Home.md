@@ -75,6 +75,7 @@ BI Tools
 * [Mule Anypoint Api Platform](https://developer.mulesoft.com/docs/display/current/Viewing+API+Analytics)
 * [[Tyk]] open source go api gateway
 * [[Swagger]]
+* [[Nginx]]
 
 ## Hosting 
 * [[linode.com | http://linode.com]] linux hosting 
