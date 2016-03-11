@@ -58,6 +58,8 @@ and can be deployed inside [[Docker]]
 
 * [How to containerize](https://www.digitalocean.com/community/tutorials/docker-explained-how-to-containerize-python-web-applications)
 
+## Charts 
+* https://github.com/mher/chartkick.py
 ## Static Sites 
 * [Pelican](http://blog.getpelican.com/)
 
