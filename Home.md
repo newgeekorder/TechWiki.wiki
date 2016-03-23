@@ -21,6 +21,7 @@ Welcome to the TechWiki wiki!
 ## Javascript  
 * [[Javascript Notes]]
 * [[Nodejs Notes]]
+* [[Isomorphic Javascript]]
 * reactive frameworks 
   * [[backbone]]
 * [[Application Framework]] including [[AngularJs Notes]]
