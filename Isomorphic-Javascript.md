@@ -20,7 +20,9 @@ app.use('/', server.expressApp); // Mount Rendr app to the main app
 ```
 
 More Rendr examples are available at https://github.com/rendrjs/rendr-examples. There are quite a few similar projects that utilize the Backbone library to write code that can run on the server or design components to be shared between both the client and server. Some of these projects can be found here: backbone-serverside and previewcod.
-Lazo.js
+
+
+## Lazo.js
 
 Lazo is similar to Rendr in that it utilizes Backbone.js. In addition, it leverages RequireJS and jQuery front-end JavaScript libraries. Lazo routes are stored in JSON file:
 
