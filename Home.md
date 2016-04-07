@@ -71,6 +71,7 @@ Welcome to the TechWiki wiki!
 BI Tools 
 * http://openbouquet.io/
 * https://github.com/airbnb/caravel
+* http://hortonworks.com/hadoop/zeppelin/#section_3
 
 ## Apis
 * [Rest Documentation]
