@@ -72,6 +72,7 @@ BI Tools
 * http://openbouquet.io/
 * https://github.com/airbnb/caravel
 * http://hortonworks.com/hadoop/zeppelin/#section_3
+* https://giraph.apache.org/- graph query tool 
 
 ## Apis
 * [Rest Documentation]
