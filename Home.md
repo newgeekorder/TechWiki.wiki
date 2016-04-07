@@ -70,6 +70,7 @@ Welcome to the TechWiki wiki!
 * [[S3]]
 BI Tools 
 * http://openbouquet.io/
+* https://github.com/airbnb/caravel
 
 ## Apis
 * [Rest Documentation]
