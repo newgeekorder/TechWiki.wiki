@@ -6,3 +6,6 @@
 ## Json 
 
 * https://github.com/kennknowles/python-jsonpath-rw jsonpath 
+
+## Gui Frameworks
+* http://nucleic.github.io/enaml/docs/
