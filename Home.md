@@ -86,6 +86,7 @@ BI Tools
 * [[Tyk]] open source go api gateway
 * [[Swagger]]
 * [[Nginx]]
+*Note:* a nice rest implementation library is http://unirest.io/
 
 ## Hosting 
 * [[linode.com | http://linode.com]] linux hosting 
