@@ -34,6 +34,20 @@ The api an be broken down by
 * Multi Get API
 * Bulk API
 
+# Example Queries 
+
+* delete 
+```
+DELETE  resources_v22\_query
+{
+  "query": {
+    "query_string": {
+      "query": "message_id:4c5533f0-81bc-48d7-b381-4c0872c549ff"
+      }
+    }
+}
+``
+
 ## Plugins 
 * Elastic Search [head](http://mobz.github.io/elasticsearch-head/) .. is a good tool to help view indexes and build queries 
 
