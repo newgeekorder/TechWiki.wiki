@@ -4,3 +4,4 @@ http://bower.io/ - "the package manager for the web"
 as usual 
 {{{npm install -g bower}}}
 
+To define the directory for assets are installed. Create a .bowerc file 
