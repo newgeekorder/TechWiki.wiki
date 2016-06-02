@@ -36,6 +36,31 @@ The api an be broken down by
 
 # Example Queries 
 
+* Update 
+Updates can be performed by PUT operations or UPDATE queries 
+
+```
+PUT v2_reference/all_xpath/filemanifestmessage
+{
+    "xpathmapping": {
+        "dc:subject": "//fmns:FileManifestMessage/FileManifest/Subject",
+        "classification": "concat-all(//fmns:FileManifestMessage/FileManifest/Classification/Key, //fmns:FileManifestMessage/FileManifest/Classification/Value)",
+        "dc:identifier": "//fmns:FileManifestMessage/FileManifest/FileDetails/FileUuid",
+        "dc:title": "//fmns:FileManifestMessage/FileManifest/FileDetails/FileUri",    	
+        "dc:source" : "//fmns:FileManifestMessage/FileManifest/Source",
+        "dc:date" :    "//fmns:FileManifestMessage/FileManifest/TimePeriod/Date",
+	    "dc:coverage" : "//fmns:FileManifestMessage/FileManifest/TerritorialCoverage"
+    },
+    "xpathnsprefix": {"fmns": "http://schemas.umusic.com/umg.eai.data-lake-messages.v1"}
+}
+```
+
+the same file can then be retrieved (without search) query 
+```
+GET v2_reference/all_xpath/filemanifestmessage
+```
+
+
 * delete 
 ```
 DELETE  resources_v22\_query
@@ -71,3 +96,6 @@ Elastic has switched their default [scripting](https://www.elastic.co/guide/en/e
 
 ## Links and Reference 
 * [Elastic Sql interface](https://github.com/NLPchina/elasticsearch-sql)
+
+## Bulk Loading 
+* http://www.embulk.org/docs/
