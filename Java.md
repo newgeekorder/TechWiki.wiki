@@ -3,7 +3,7 @@
 
 Lambdas are compact single method classes that represent behavior. They can either be assigned to a variable or passed around to other methods just like we pass data as arguments.
 
-{{{{{{
+```java
 // Concatenating strings
 (String s1, String s2) -> s1+s2;
 
@@ -18,4 +18,4 @@ Lambdas are compact single method classes that represent behavior. They can eith
 
 // Expecting no arguments and invoking another method
 () -> doSomething();
-}}}}}}
+```
