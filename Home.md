@@ -4,6 +4,7 @@ Welcome to the TechWiki wiki!
 * [[Dart Web Application]]
 
 ## Languages 
+* [[Java]]
 * [[Python]] and python for finance 
    * [[Python Web]]
    * [[Python Api]]
