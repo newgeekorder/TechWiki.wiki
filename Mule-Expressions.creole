@@ -1,0 +1,15 @@
+== Expression Types (Evaluators) ==
+
+* **attachment**, attachments, attachments-list
+* **bean        **- Spring bean values can be extracted and changed
+<code>
+With Mule 3.3, use MEL:
+<when expression="#[app.registry.myBean.myMethod()]">
+With older Mules, use Groovy:
+
+<when expression="muleContext.registry.lookupObject('myBean').myMethod()" evaluator="groovy">
+</code>
+* **endpoint** - Get or check, display attributes on one of the projects enpoints
+<code>
+#[endpoint:myEP.address]
+</code>
