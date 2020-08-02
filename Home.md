@@ -47,6 +47,7 @@ Also of note http://reactivex.io/ is cross platform reactive async framework
 * [[Vertx Notes]]
 
 ### Mule 
+* [[Mule Expressions]]
 * [[Mule Performance Configuration]]
 
 ### Api
