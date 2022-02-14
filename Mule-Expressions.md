@@ -28,3 +28,11 @@ Using mule expressions and set variable:
 
 Or using groovy 
 
+```java
+println "http request"  + message.getInboundProperty("http.query.params")
+Map params = message.getInboundProperty("http.query.params")
+if (params != null ){
+   message.setInvocationProperty('startDate', params.startDate )
+   message.setInvocationProperty('endDate', params.endDate )
+}
+```
