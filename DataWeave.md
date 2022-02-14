@@ -24,4 +24,5 @@ list/object.foreach{ key, value ->
 }
 
 **p()* get properties https://docs.mulesoft.com/dataweave/2.3/dw-mule-functions-p
+R3n?*tgR8B;81>3x
 
