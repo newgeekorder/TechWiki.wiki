@@ -1,4 +1,4 @@
-== Expression Types (Evaluators) ==
+## Expression Types (Evaluators) ##
 
 * **attachment**, attachments, attachments-list
 * **bean        **- Spring bean values can be extracted and changed
@@ -10,11 +10,12 @@ With Mule 3.3, use MEL:
 With older Mules, use Groovy:
 
 <when expression="muleContext.registry.lookupObject('myBean').myMethod()" evaluator="groovy">
-</code>
+```
 * **endpoint** - Get or check, display attributes on one of the projects enpoints
-<code>
+
+```java
 #[endpoint:myEP.address]
-</code>
+```
 
 
 ## Capturing Inbound Request Parameters 
