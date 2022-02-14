@@ -4,16 +4,18 @@
 * **bean        **- Spring bean values can be extracted and changed
 
 With Mule 3.3, use MEL:
+
 ``
 <when expression="#[app.registry.myBean.myMethod()]">
 ``
 With older Mules, use Groovy:
 
+```
 <when expression="muleContext.registry.lookupObject('myBean').myMethod()" evaluator="groovy">
 ```
-* **endpoint** - Get or check, display attributes on one of the projects enpoints
+**endpoint** - Get or check, display attributes on one of the projects enpoints
 
-```java
+```
 #[endpoint:myEP.address]
 ```
 
