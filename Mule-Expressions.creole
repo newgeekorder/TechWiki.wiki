@@ -15,3 +15,13 @@ With older Mules, use Groovy:
 <code>
 #[endpoint:myEP.address]
 </code>
+
+
+## Capturing Inbound Request Parameters 
+Using mule expressions and set variable:
+```
+#[message.inboundProperties.'http.uri.params']
+```
+
+Or using groovy 
+
