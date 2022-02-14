@@ -1,7 +1,7 @@
 ## Expression Types (Evaluators) ##
 
 * **attachment**, attachments, attachments-list
-* **bean        **- Spring bean values can be extracted and changed
+* **bean**- Spring bean values can be extracted and changed
 
 With Mule 3.3, use MEL:
 
