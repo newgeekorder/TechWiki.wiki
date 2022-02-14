@@ -17,6 +17,11 @@ items: payload.books map (item, index) -> {
       }
 }
 ```
+the groovy closest equivalent would be 
+```
+list/object.foreach{ key, value ->
+// do something 
+}
 
 **p()* get properties https://docs.mulesoft.com/dataweave/2.3/dw-mule-functions-p
 
