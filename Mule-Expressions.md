@@ -1,4 +1,4 @@
-## Expression Types (Evaluators) ##
+## Expression Types (Evaluators) 
 
 * **attachment**, attachments, attachments-list
 * **bean**- Spring bean values can be extracted and changed
