@@ -36,6 +36,7 @@ Welcome to the TechWiki wiki!
 
 # Spring 
 * [[Spring Rest]]
+* [[Spring JPA]]
 
 ### Java Web Frameworks 
 * [[Zk Notes]] 
