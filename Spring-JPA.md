@@ -39,3 +39,14 @@ Pagination and native is also possible
   nativeQuery = true)
 Page<User> findAllUsersWithPagination(Pageable pageable);
 ```
+
+## Passing Parameters 
+Parameters can be passed numbered or named 
+
+Numbered
+```java
+@Query(
+  value = "SELECT * FROM Users u WHERE u.status = ?1", 
+  nativeQuery = true)
+User findUserByStatusNative(Integer status);
+```
