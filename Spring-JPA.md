@@ -18,3 +18,12 @@ Writing queries in native sql
 Collection<User> findAllActiveUsersNative();
 ```
 
+## JPQL - Order and Pagination 
+
+
+### Pagination 
+
+```java
+@Query(value = "SELECT u FROM User u ORDER BY id")
+Page<User> findAllUsersWithPagination(Pageable pageable);
+```
