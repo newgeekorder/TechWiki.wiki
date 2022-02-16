@@ -50,3 +50,12 @@ Numbered
   nativeQuery = true)
 User findUserByStatusNative(Integer status);
 ```
+
+Named parameters 
+
+```java
+@Query("SELECT u FROM User u WHERE u.status = :status and u.name = :name")
+User findUserByStatusAndNameNamedParams(
+  @Param("status") Integer status, 
+  @Param("name") String name);
+```
