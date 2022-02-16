@@ -29,3 +29,13 @@ Pass the pagination object to a query
 @Query(value = "SELECT u FROM User u ORDER BY id")
 Page<User> findAllUsersWithPagination(Pageable pageable);
 ```
+
+Pagination and native is also possible 
+
+```java 
+@Query(
+  value = "SELECT * FROM Users ORDER BY id", 
+  countQuery = "SELECT count(*) FROM Users", 
+  nativeQuery = true)
+Page<User> findAllUsersWithPagination(Pageable pageable);
+```
