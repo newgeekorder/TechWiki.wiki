@@ -23,6 +23,8 @@ Collection<User> findAllActiveUsersNative();
 
 ### Pagination 
 
+Pass the pagination object to a query 
+
 ```java
 @Query(value = "SELECT u FROM User u ORDER BY id")
 Page<User> findAllUsersWithPagination(Pageable pageable);
