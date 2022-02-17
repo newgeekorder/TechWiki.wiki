@@ -67,6 +67,7 @@ Also of note http://reactivex.io/ is cross platform reactive async framework
 * [[Chef]], [[Vagrant]], [[Ansible]], [[Puppet]]
 * [[Deploying Nodejs]]
 * [[Manage keys for Automatic Login]]
+* [[Azure DevOps]] and Architecture
 
 ## Networking 
 * [[Software Defined Networking]]
