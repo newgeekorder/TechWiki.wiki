@@ -13,7 +13,7 @@ Manging your Resources
 From your portal.azure.com
 - All Services -> Resource Groups - gives you a view on the Resource Groups created 
 - Apply tags that show the name of the project or business group. Then filter the list based on desired tags etc. 
-- Each Resource group contains related functionality e.g. VM + storage.
+- Each Resource group contains related functionality e.g. VM + storage. They may be deleted as a group or individual items removed, moved between Resource Groups. 
 
 
 
