@@ -49,6 +49,7 @@ Welcome to the TechWiki wiki!
 * [reactor](https://github.com/reactor/reactor) the async framework for java 
 Also of note http://reactivex.io/ is cross platform reactive async framework 
 * [[Vertx Notes]]
+* [[Vaadin]]
 
 ### Mule 
 * [[Mule Expressions]]
