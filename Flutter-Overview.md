@@ -60,9 +60,12 @@ The body of the box is painted in layers. The bottom-most layer is the color, wh
 ```dart
 Container (
    decoration: BoxDecoration(
-          
-   )
+     image: DecorationImage(
+       images:AssetImage('assets/beach.jpg')
+       fit: BoxFit
+   ),
 )
+```
 
 other decoration classes are 
 *  FlutterLogoDecoration ShapeDecoration UnderlineTabIndicator
