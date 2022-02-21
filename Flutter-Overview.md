@@ -1,10 +1,14 @@
 ## Flutter Overview 
 
 Flutter Widgets 
-- Scaffold 
-- Container 
+- Scaffold - create the layout. Consists of 
+  * AppBar - a header. Typically ```AppBar(title: Text('my title of the app'))```
+  * body - body of the application 
+- Container - a container that can contain other widgets 
+  - Center widget - centres contents on the centre screen
 - Text
 - Image 
+- AppBar 
 
 ## Getting Started 
 ```
@@ -26,6 +30,7 @@ A basic starter class is made up of widgets. They can be
 * stateful??
 
 When a widget is created (with an optional new method) the default **build** method is called 
+Most widgets support a **child** parameter to support easily adding widgets 
 
 A hello world widget class 
 
@@ -41,6 +46,27 @@ Widget build(BuildContext context){
 }
 }
 ```
+
+### Assets 
+Assets like images are stored in the assets folder 
+Each asset folder (or individual) assets needs to be declared in the **pubspec.yaml**
+
+
+**Containers**  - hold other widgets and can be styled or **decorated**. These decorations can be 
+* BoxDecoration -  box has a border, a body, and may cast a boxShadow. It also maybe a circle with a radius 
+The body of the box is painted in layers. The bottom-most layer is the color, which fills the box. Above that is the gradient, which also fills the box. Finally there is the image, the precise alignment of which is controlled by the DecorationImage class.
+
+
+```dart
+Container (
+   decoration: BoxDecoration(
+          
+   )
+)
+
+other decoration classes are 
+*  FlutterLogoDecoration ShapeDecoration UnderlineTabIndicator
+Api's here: https://api.flutter.dev/flutter/painting/BoxDecoration-class.html
 
 ### Layout 
 
