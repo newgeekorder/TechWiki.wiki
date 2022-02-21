@@ -9,6 +9,7 @@ Flutter Widgets
 - Text
 - Image 
 - AppBar 
+- Drawer 
 
 ## Getting Started 
 ```
@@ -71,7 +72,14 @@ other decoration classes are
 *  FlutterLogoDecoration ShapeDecoration UnderlineTabIndicator
 Api's here: https://api.flutter.dev/flutter/painting/BoxDecoration-class.html
 
+
 ### Layout 
+
+#### Drawer - common mobile organizer
+Scaffold supports a drawer property. Drawer takes a single component, most commonly a list view. 
+It also supports 
+* header 
+* background image
 
 ### State Management 
 
