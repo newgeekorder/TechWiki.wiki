@@ -81,6 +81,12 @@ It also supports
 * header 
 * background image
 
+
+# Navigation 
+we can use the **Navigator** class that consists a stack of pages. We use two methods 
+* push screens/pages on to the stack 
+* pop method to pop the page off 
+
 ### State Management 
 
 
