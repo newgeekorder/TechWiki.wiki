@@ -83,6 +83,9 @@ It also supports
 
 
 # Navigation 
+Typically, small applications are served well by just using the Navigator API, via the MaterialApp constructor’s MaterialApp.routes property.
+more complex apps use the Router Api
+
 we can use the **Navigator** class that consists a stack of pages. We use two methods 
 * push screens/pages on to the stack 
 * pop method to pop the page off 
