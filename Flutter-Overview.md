@@ -92,6 +92,18 @@ we can use the **Navigator** class that consists a stack of pages. We use two me
 * push screens/pages on to the stack 
 * pop method to pop the page off 
 
+## Named Routes 
+In the main app we can define named routes 
+```
+  Widget build(BuildContext context) {
+    return  MaterialApp(
+      theme: ThemeData(primarySwatch: Colors.blueGrey),
+      routes: {},
+      home:  Intro_Screen()
+    );
+  }
+```
+
 ### State Management 
 
 
