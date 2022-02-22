@@ -98,10 +98,14 @@ In the main app we can define named routes
   Widget build(BuildContext context) {
     return  MaterialApp(
       theme: ThemeData(primarySwatch: Colors.blueGrey),
-      routes: {},
-      home:  Intro_Screen()
+      routes: {
+        '/' : (context) => Intro_Screen(),
+        '/bmi' : (context) => BmiScreen()
+      },
+      initialRoute: '/',
+      // home not used when we are using routes
+     // home:  Intro_Screen()
     );
-  }
 ```
 
 ### State Management 
