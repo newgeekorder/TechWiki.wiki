@@ -4,6 +4,8 @@ Flutter Widgets
 - Scaffold - create the layout. Consists of 
   * AppBar - a header. Typically ```AppBar(title: Text('my title of the app'))```
   * body - body of the application 
+  * suports a Drawer 
+  * bottomNavigaiton bar 
 - Container - a container that can contain other widgets 
   - Center widget - centres contents on the centre screen
 - Text
