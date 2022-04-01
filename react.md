@@ -1,9 +1,9 @@
 # React and Gradle 
 Using the node plugin we can execute node command to develop, test and deploy 
 
-```
+```java
     id "com.github.node-gradle.node" version "3.2.1"
-``
+```
 so for react dev start we can 
 ```
 task start(type: NpmTask, dependsOn: npmInstall) {
