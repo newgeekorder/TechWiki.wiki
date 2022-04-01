@@ -1,1 +1,25 @@
+# React and Gradle 
+Using the node plugin we can execute node command to develop, test and deploy 
+
+```
+    id "com.github.node-gradle.node" version "3.2.1"
+``
+so for react dev start we can 
+```
+task start(type: NpmTask, dependsOn: npmInstall) {
+    args = ['run', 'start']
+}
+```
+bundle for production build 
+```
+task bundle(type: NpmTask, dependsOn: npmInstall) {
+    args = ['run', 'build']
+}
+
+assemble.dependsOn(bundle)
+```
+
+
+## Data Tables 
+
 * https://react.rocks/tag/DataTable
