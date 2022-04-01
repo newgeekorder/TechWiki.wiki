@@ -22,7 +22,13 @@ task bundle(type: NpmTask, dependsOn: npmInstall) {
 * react helmet plugin
 
 # React Sass
+1)First install sass dependency using npm:
 
+npm install sass
+
+2)Import your sass file to your componentName.js file
+
+import '../scss/FileName.scss';
 
 ## Static Site 
 https://yasoob.me/posts/how-to-prerender-react-apps-using-prerender-io-seo/
