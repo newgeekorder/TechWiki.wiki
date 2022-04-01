@@ -16,6 +16,10 @@ task bundle(type: NpmTask, dependsOn: npmInstall) {
     args = ['run', 'build']
 }
 
+
+# Header Elements 
+* react helmet plugin
+
 ## Static Site 
 https://yasoob.me/posts/how-to-prerender-react-apps-using-prerender-io-seo/
 
