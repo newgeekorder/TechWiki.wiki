@@ -36,3 +36,16 @@ if (params != null ){
    message.setInvocationProperty('endDate', params.endDate )
 }
 ```
+
+## Mule Database Resultset to Json 
+
+```java
+import groovy.json.JsonOutput
+result = []
+payload.each{ it ->
+//	println JsonOutput.prettyPrint(JsonOutput.toJson(it))
+	result.add(it)
+}
+output = JsonOutput.prettyPrint(JsonOutput.toJson(result))
+return output
+```
